@@ -1,0 +1,94 @@
+name: Update generated data
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Manual runs do not queue behind a scheduled run that is holding for the morning.
+concurrency:
+  group: update-data-run-${{ github.event_name }}
+  cancel-in-progress: false
+
+env:
+  FORMATION_SOURCE: ${{ vars.FORMATION_SOURCE || 'fixture' }}
+  OPERATION_REVISION: ${{ vars.OPERATION_REVISION || '202603' }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: update-generated-data
+      cancel-in-progress: false
+    outputs:
+      slots: ${{ steps.hold.outputs.slots }}
+      until: ${{ steps.hold.outputs.until }}
+    steps: &refresh_steps
+      - name: Check out the latest branch state
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run Python tests
+        run: python -m unittest discover -s tests -p "test_*.py"
+
+      - name: Update static train snapshots
+        run: >-
+          python -m scripts.update_data
+          --source "$FORMATION_SOURCE"
+          --operation-revision "$OPERATION_REVISION"
+          --allow-unavailable
+
+      - name: Backfill missing historical snapshots
+        if: env.FORMATION_SOURCE != 'fixture'
+        run: python -m scripts.backfill_history
+
+      - name: Validate generated data
+        run: python -m scripts.validation
+
+      - name: Commit valid changes
+        run: python -m scripts.commit_data
+
+      - name: Plan a hold until the morning publication
+        id: hold
+        if: github.event_name == 'schedule' && env.FORMATION_SOURCE != 'fixture' && vars.MORNING_HOLD != 'off'
+        run: python -m scripts.morning_hold
+
+  # Waits on the cheapest runner, one short job at a time. A lost slot must not fail the run,
+  # because Pages deploys only after a successful one.
+  hold:
+    needs: update
+    if: needs.update.outputs.slots != ''
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        slot: ${{ fromJSON(needs.update.outputs.slots || '[0]') }}
+    steps:
+      - name: Wait for the morning publication
+        env:
+          UNTIL: ${{ needs.update.outputs.until }}
+        run: |
+          remaining=$(( UNTIL - $(date +%s) ))
+          if (( remaining > 0 )); then sleep "$(( remaining < 810 ? remaining : 810 ))"; fi
+
+  morning-update:
+    needs: [update, hold]
+    if: ${{ !cancelled() && needs.update.result == 'success' && needs.update.outputs.slots != '' }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: update-generated-data
+      cancel-in-progress: false
+    steps: *refresh_steps
