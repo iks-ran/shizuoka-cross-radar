@@ -1125,7 +1125,7 @@
     },
     {
       "diagramId": "A86",
-      "observedDays": 29,
+      "observedDays": 30,
       "outcomes": [
         {
           "families": [
@@ -1160,7 +1160,7 @@
             "K",
             "L"
           ],
-          "days": 3
+          "days": 4
         },
         {
           "families": [
@@ -1485,13 +1485,13 @@
     },
     {
       "diagramId": "A145",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
             "V"
           ],
-          "days": 25
+          "days": 26
         },
         {
           "families": [
