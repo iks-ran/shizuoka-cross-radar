@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
+import { HeaderScene, LineStrip, RouteBar } from './LineParts'
+import { SeatPlan, layoutMessage, planUnits } from './SeatPlan'
 import { loadStaticData, loadHistoryIndex, loadHistoricalData, type HistoryIndex, type StaticData } from './data'
 import {
   DEFAULT_RESULT_VISIBILITY,
@@ -19,6 +21,7 @@ import {
 } from './domain/time'
 import { detectLocale, intlLocale, translate, type MessageKey } from './i18n'
 import type {
+  FormationDefinition,
   FormationPrediction,
   FormationSummary,
   Locale,
@@ -105,6 +108,9 @@ interface TrainCardProps {
   locale: Locale
   journey: ScheduledJourney | null
   journeyLegSummaries: FormationSummary[]
+  definitions: FormationDefinition[]
+  /** Changes with every search, so the drawn train rolls in again. */
+  searchKey: string
 }
 
 function TrainCard({
@@ -114,6 +120,8 @@ function TrainCard({
   locale,
   journey,
   journeyLegSummaries,
+  definitions,
+  searchKey,
 }: TrainCardProps) {
   const t = (key: MessageKey, values?: Record<string, string | number>) => translate(locale, key, values)
   const trainDestination = locale === 'zh-CN'
@@ -125,6 +133,7 @@ function TrainCard({
   const surcharge = surchargeMessage(result.service)
   const direct = result.matchType === 'direct'
   const lastLeg = journey?.legs.at(-1)
+  const units = planUnits(summary, definitions)
 
   return (
     <article className={`train-card train-card-${summary.status}`}>
@@ -170,6 +179,20 @@ function TrainCard({
         </div>
       </div>
 
+      {units.length > 0 && (
+        <div className="card-plan" key={searchKey}>
+          <SeatPlan
+            units={units}
+            status={summary.status}
+            eastbound={result.service.direction === 'eastbound'}
+            label={(unit) => t(layoutMessage[unit.layout])}
+            badge={summary.status === 'unknown'
+              ? <span className="prediction-badge">{t('predicted')}</span>
+              : summary.basis === 'planned' && <span className="planned-badge">{t('planned')}</span>}
+          />
+        </div>
+      )}
+
       {!direct && (
         <section className="complete-route" aria-label={t('fastestWholeRoute')}>
           {journey && lastLeg ? (
@@ -185,6 +208,7 @@ function TrainCard({
                 <span>{t('transfers', { count: journey.transferCount })}</span>
                 <span>{t('totalMinutes', { minutes: journey.durationMinutes })}</span>
               </p>
+              <RouteBar journey={journey} summaries={journeyLegSummaries} stations={stations} locale={locale} />
               <ol className="journey-legs">
                 {journey.legs.map((leg, index) => {
                   const fromStation = stationName(stations, leg.fromStop.stationId, locale)
@@ -454,6 +478,7 @@ export default function App() {
   const showsIndirect = visibleResults.some(({ result }) => result.matchType !== 'direct')
   const showsPrediction = visibleResults.some(({ summary, journeyLegSummaries }) =>
     summary.prediction || journeyLegSummaries.some((leg) => leg.prediction))
+  const showsPlan = visibleResults.some(({ summary }) => planUnits(summary, data.formations.formations).length > 0)
   const showsSurcharge = visibleResults.some(({ result, journey }) =>
     surchargeMessage(result.service) || journey?.legs.some((leg) => surchargeMessage(leg.service)))
   const filterToggle = (key: Exclude<keyof ResultVisibilitySettings, 'minimumIndirectMinutes'>, label: MessageKey) => (
@@ -500,6 +525,7 @@ export default function App() {
             </button>
           ))}
         </nav>
+        <HeaderScene />
       </header>
 
       <main className="shell">
@@ -530,6 +556,8 @@ export default function App() {
               </select>
             </label>
           </div>
+
+          <LineStrip stations={data.timetable.stations} origin={origin} destination={destination} locale={locale} />
 
           <div className="when-fields">
             <div className="history-date">
@@ -624,6 +652,8 @@ export default function App() {
                   locale={locale}
                   journey={journey}
                   journeyLegSummaries={journeyLegSummaries}
+                  definitions={data.formations.formations}
+                  searchKey={`${origin}-${destination}-${selectedDate}-${departureTime}`}
                 />
               ))}
             </div>
@@ -640,6 +670,7 @@ export default function App() {
           <p className="independent-note">{t('independentNotice')}</p>
           <ul className="footer-notes">
             {showsIndirect && <li>{t('firstLegNote')}</li>}
+            {showsPlan && <li>{t('seatPlanNote')}</li>}
             {showsPlanned && <li>{t('plannedWarning')}</li>}
             {showsPrediction && <li>{t('predictionNote')}</li>}
             {showsSurcharge && <li>{t('surchargeNote')}</li>}

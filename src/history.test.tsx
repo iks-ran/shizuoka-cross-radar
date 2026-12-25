@@ -1,4 +1,4 @@
-import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
+import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import App from './App'
 import { loadHistoricalData, loadHistoryIndex } from './data'
@@ -137,7 +137,11 @@ it('labels an unknown formation with an archive estimate without changing its st
   render(<App />)
   expect(await screen.findByText('123M')).toBeInTheDocument()
   expect(screen.getByRole('heading', { name: 'Formation unknown' })).toBeInTheDocument()
-  expect(screen.getByText('Estimate')).toBeInTheDocument()
+  expect(screen.getByText('Estimate', { ignore: '.seat-plan *' })).toBeInTheDocument()
+  const seatPlan = document.querySelector<HTMLElement>('.seat-plan')
+  expect(seatPlan).toHaveClass('plan-unknown')
+  expect(seatPlan!.querySelectorAll('.plan-body')).toHaveLength(3)
+  expect(within(seatPlan!).getByText('Estimate')).toBeInTheDocument()
   expect(screen.getByText('Probably cross seats (75%)')).toBeInTheDocument()
   expect(screen.getByText(/From 4 days of records \(2026-09-06 – 2026-09-09\), usually S/)).toBeInTheDocument()
   expect(screen.getByText(/how often each diagram ran/)).toBeInTheDocument()

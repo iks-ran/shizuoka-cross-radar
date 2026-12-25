@@ -13,6 +13,7 @@ Choose two of the line's 43 stations, a date, and a departure time. The site lis
 - The formation at your boarding station, and how many of its cars have cross seats
 - Direct trains, plus trains that cover only part of your trip, with the fastest route that uses them
 - A separate estimate for trains whose formation isn't known, based on the last 30 days
+- A seat plan of each train, drawn from its formation or its estimate, and labeled when it's planned or estimated
 - A label on limited expresses and Home Liners, which need an extra ticket
 - Filters for seat type and minimum ride time, and the timetables and formations of the last 30 days
 
