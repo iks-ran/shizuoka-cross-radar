@@ -67,7 +67,9 @@ describe('checked-in static data', () => {
 
   it('attaches checked-in archive estimates only to unknown diagrammed segments', () => {
     const model = formationModelJson as FormationModelData
-    expect(model.trainingDates).toEqual(historyIndexJson.dates.map((entry) => entry.serviceDate).sort())
+    const archived = historyIndexJson.dates.map((entry) => entry.serviceDate).sort()
+    // After a new operation revision, the counts cover only the dates that share it.
+    expect(model.trainingDates).toEqual(archived.slice(-model.trainingDates.length))
     for (const service of timetable.services) {
       for (const segment of service.operationSegments) {
         const summary = formationAtStation(
@@ -78,7 +80,9 @@ describe('checked-in static data', () => {
         expect(segment.diagramIds.length).toBeGreaterThan(0)
         expect(summary.prediction.crossSeatProbability).toBeGreaterThanOrEqual(0)
         expect(summary.prediction.crossSeatProbability).toBeLessThanOrEqual(1)
-        expect(summary.prediction.observedDays).toBeGreaterThanOrEqual(model.minimumObservedDays)
+        const { basis } = summary.prediction
+        if (basis.method === 'rotation') expect(basis.lastSeen < latest.serviceDate).toBe(true)
+        else expect(basis.observedDays).toBeGreaterThanOrEqual(model.minimumObservedDays)
         expect(summary.prediction.likelyFamilies.length).toBeGreaterThan(0)
       }
     }

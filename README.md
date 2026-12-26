@@ -12,7 +12,7 @@ Choose two of the line's 43 stations, a date, and a departure time. The site lis
 
 - The formation at your boarding station, and how many of its cars have cross seats
 - Direct trains, plus trains that cover only part of your trip, with the fastest route that uses them
-- A separate estimate for trains whose formation isn't known, based on the last 30 days
+- A separate estimate for trains whose formation isn't known, worked out from where the trainsets ran on earlier days
 - A seat plan of each train, drawn from its formation or its estimate, and labeled when it's planned or estimated
 - A label on limited expresses and Home Liners, which need an extra ticket
 - Filters for seat type and minimum ride time, and the timetables and formations of the last 30 days
@@ -52,6 +52,8 @@ tests/                Python tests
 .github/workflows/    Scheduled data updates and GitHub Pages deployment
 ```
 
+Trainsets work through the diagrams in a nearly fixed order, so a train with no report is estimated from the diagram its trainset ran the day before, or up to seven days back. `scripts/rotation.py` learns that order from the last 30 days. When there's no clear trail, the estimate counts how often each train type ran the diagram instead.
+
 The update workflow runs on a schedule and commits new data. If a source fails or its data doesn't pass validation, the last good data stays. The site is deployed again whenever the data changes or something is pushed to `main`.
 
 ## Deploy your own copy
@@ -63,7 +65,7 @@ The update workflow runs on a schedule and commits new data. If a source fails o
 | Variable | Default | Purpose |
 | --- | --- | --- |
 | `FORMATION_SOURCE` | `fixture` | `tokaido-shizuoka` collects real data. The default replaces the current data with offline samples. |
-| `OPERATION_REVISION` | `202603` | The operation-table revision, which must match the current timetable |
+| `OPERATION_REVISION` | `202603` | The operation-table revision, which must match the current timetable. Estimates start over when it changes, because the diagram order does too |
 | `MORNING_HOLD` | on | `off` stops an overnight update from waiting until 07:05 JST to collect the new day's data |
 
 To collect data by hand:

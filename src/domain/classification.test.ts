@@ -121,8 +121,8 @@ const service = (segment: OperationSegment): TrainService => ({
 const latest = (assignments: LatestData['assignments']): LatestData => ({
   schemaVersion: 1,
   timeZone: 'Asia/Tokyo',
-  serviceDate: '2026-08-26',
-  updatedAt: '2026-08-26T19:00:02+09:00',
+  serviceDate: '2026-10-27',
+  updatedAt: '2026-10-27T19:00:02+09:00',
   source: { id: 'tokaido-shizuoka', label: 'Unyo', url: null, isMock: false },
   assignments,
 })
@@ -414,9 +414,7 @@ describe('archive formation predictions', () => {
     expect(summary.prediction).toEqual({
       crossSeatProbability: 0.25,
       likelyFamilies: ['T'],
-      observedDays: 4,
-      trainingFrom: '2026-10-24',
-      trainingTo: '2026-10-27',
+      basis: { method: 'frequency', observedDays: 4, trainingFrom: '2026-10-24', trainingTo: '2026-10-27' },
     })
   })
 
@@ -435,7 +433,7 @@ describe('archive formation predictions', () => {
     expect(summary.rawFormation).toBe('T12')
     expect(summary.prediction?.crossSeatProbability).toBe(0.75)
     expect(summary.prediction?.likelyFamilies).toEqual(['T', 'K'])
-    expect(summary.prediction?.observedDays).toBe(4)
+    expect(summary.prediction?.basis).toMatchObject({ method: 'frequency', observedDays: 4 })
   })
 
   it('estimates a diagram whose current report could not be parsed', () => {
@@ -446,6 +444,67 @@ describe('archive formation predictions', () => {
       mixed313,
     )
     expect(prediction?.crossSeatProbability).toBe(0.25)
+  })
+
+  const rotated: FormationModelData = {
+    ...mixed313,
+    rotation: [
+      { serviceDate: '2026-10-26', diagrams: [
+        { diagramId: 'A21', lastSeen: '2026-10-25', outcomes: [{ families: ['N'], probability: 1 }] },
+      ] },
+      { serviceDate: '2026-10-27', diagrams: [
+        { diagramId: 'A21', lastSeen: '2026-10-26', outcomes: [
+          { families: ['S'], probability: 0.95 }, { families: ['T'], probability: 0.05 },
+        ] },
+        { diagramId: 'A50', lastSeen: '2026-10-24', outcomes: [
+          { families: ['T'], probability: 0.9 }, { families: ['S'], probability: 0.1 },
+        ] },
+      ] },
+    ],
+  }
+
+  it('follows the trainset for the date shown instead of counting past days', () => {
+    const summary = formationAtStation(service(segment(['A21'])), 'numazu', stations, latest([]), definitions, rotated)
+    expect(summary.status).toBe('unknown')
+    expect(summary.prediction).toEqual({
+      crossSeatProbability: 0.95,
+      likelyFamilies: ['S'],
+      basis: { method: 'rotation', lastSeen: '2026-10-26' },
+    })
+
+    const dayBefore = { ...latest([]), serviceDate: '2026-10-26' }
+    expect(predictSegmentFormation(segment(['A21']), dayBefore, definitions, rotated)?.likelyFamilies).toEqual(['N'])
+  })
+
+  it('names the oldest sighting behind a train made of several diagrams', () => {
+    const prediction = predictSegmentFormation(segment(['A21', 'A50']), latest([]), definitions, rotated)
+    expect(prediction?.likelyFamilies).toEqual(['S', 'T'])
+    expect(prediction?.crossSeatProbability).toBeCloseTo(1 - 0.05 * 0.9)
+    expect(prediction?.basis).toEqual({ method: 'rotation', lastSeen: '2026-10-24' })
+  })
+
+  it('falls back to past days for diagrams and dates without a trail', () => {
+    const uncovered = predictSegmentFormation(segment(['A41']), latest([]), definitions, rotated)
+    expect(uncovered?.basis.method).toBe('frequency')
+    // One counted diagram is enough to describe the whole estimate by its counts.
+    const mixed = predictSegmentFormation(segment(['A21', 'A41']), latest([]), definitions, rotated)
+    expect(mixed?.basis).toMatchObject({ method: 'frequency', observedDays: 4 })
+    expect(mixed?.likelyFamilies).toEqual(['S', 'K'])
+    const earlier = { ...latest([]), serviceDate: '2026-10-25' }
+    expect(predictSegmentFormation(segment(['A21']), earlier, definitions, rotated)?.basis.method).toBe('frequency')
+  })
+
+  it('never lets an estimate replace a formation reported that day', () => {
+    const reported = latest([{ diagramId: 'A21', rawFormation: 'T4', currentUnits: ['T4'], parseStatus: 'parsed' }])
+    const summary = formationAtStation(service(segment(['A21'])), 'numazu', stations, reported, definitions, rotated)
+    expect(summary.status).toBe('all_longitudinal')
+    expect(summary.prediction).toBeUndefined()
+    expect(predictSegmentFormation(segment(['A21']), reported, definitions, rotated)).toBeNull()
+  })
+
+  it('does not apply the counts to dates they do not cover', () => {
+    const oldRevision = { ...latest([]), serviceDate: '2026-10-01' }
+    expect(predictSegmentFormation(segment(['A21']), oldRevision, definitions, mixed313)).toBeNull()
   })
 
   it('withholds an estimate without enough history for every unreported diagram', () => {

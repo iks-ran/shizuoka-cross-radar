@@ -51,6 +51,7 @@ const messages = {
     predictionLikelyCross: 'Probably cross seats ({percent}%)',
     predictionLikelyLongitudinal: 'Probably longitudinal ({percent}% cross)',
     predictionUncertain: 'Could go either way ({percent}% cross)',
+    predictionRotation: 'From where trainsets ran up to {date}, most likely {formation}',
     predictionBasis: 'From {days} days of records ({from} – {to}), usually {formation}',
     predictionShort: '{percent}% cross',
     updated: 'Formations as of {time}',
@@ -80,7 +81,7 @@ const messages = {
     planBox: 'Box',
     planLongitudinal: 'Longitudinal',
     seatPlanNote: 'Seat drawings show each unit’s seat type from above, with Atami on the right and the sea side at the bottom. The real number of seats and the order of coupled units can differ. A dashed drawing is an estimate.',
-    predictionNote: 'Estimates are based on how often each diagram ran with each train type on past days. They aren’t confirmed and don’t affect the filters.',
+    predictionNote: 'Estimates follow each trainset from the diagram it ran one day to the one it usually runs next. If there’s nothing to follow, they count how often each train type ran that diagram on past days. They aren’t confirmed and don’t affect the filters.',
   },
   ja: {
     historyMissing: '記録なし',
@@ -132,6 +133,7 @@ const messages = {
     predictionLikelyCross: 'クロスシートの可能性が高め（{percent}%）',
     predictionLikelyLongitudinal: 'ロングシートの可能性が高め（クロス{percent}%）',
     predictionUncertain: 'どちらとも言えません（クロス{percent}%）',
+    predictionRotation: '{date}までの各編成の動きから、{formation}が有力',
     predictionBasis: '過去{days}日分（{from}〜{to}）の記録では{formation}が最多',
     predictionShort: 'クロス{percent}%',
     updated: '編成 {time}時点',
@@ -161,7 +163,7 @@ const messages = {
     planBox: 'ボックス',
     planLongitudinal: 'ロング',
     seatPlanNote: '座席の図は、各編成の座席の種類を真上から描いたものです。右が熱海方面、下が海側です。実際の座席数や連結した編成の並び順は、図と異なることがあります。破線の図は予想です。',
-    predictionNote: '予想は、各運用に過去どの車両が何日入ったかをもとに計算しています。確定情報ではなく、絞り込みにも使っていません。',
+    predictionNote: '予想は、各編成が翌日どの運用に入ることが多いかをたどって計算しています。たどれないときは、その運用に過去どの車両が何日入ったかをもとにしています。確定情報ではなく、絞り込みにも使っていません。',
   },
   'zh-CN': {
     historyMissing: '无记录',
@@ -213,6 +215,7 @@ const messages = {
     predictionLikelyCross: '大概率有横排座椅（{percent}%）',
     predictionLikelyLongitudinal: '大概率是长条座椅（横排 {percent}%）',
     predictionUncertain: '不好说（横排 {percent}%）',
+    predictionRotation: '根据截至 {date} 各编组的运行情况，最可能是 {formation}',
     predictionBasis: '根据 {days} 天的记录（{from} – {to}），多为 {formation}',
     predictionShort: '横排 {percent}%',
     updated: '编组信息截至 {time}',
@@ -242,7 +245,7 @@ const messages = {
     planBox: '对坐',
     planLongitudinal: '长条',
     seatPlanNote: '座位图是各编组座椅类型的俯视图，右边是热海方向，下方是海侧。实际座位数和连挂编组的前后顺序可能与图不同。虚线图是预估。',
-    predictionNote: '预估是根据过去各交路由哪种车型担当的天数推算的，不是确定信息，也不影响筛选。',
+    predictionNote: '预估是顺着各编组每天接续的交路推算的；无法推算时，改看过去该交路由哪种车型担当的天数。预估不是确定信息，也不影响筛选。',
   },
 } as const
 

@@ -144,9 +144,40 @@ it('labels an unknown formation with an archive estimate without changing its st
   expect(within(seatPlan!).getByText('Estimate')).toBeInTheDocument()
   expect(screen.getByText('Probably cross seats (75%)')).toBeInTheDocument()
   expect(screen.getByText(/From 4 days of records \(2026-09-06 – 2026-09-09\), usually S/)).toBeInTheDocument()
-  expect(screen.getByText(/how often each diagram ran/)).toBeInTheDocument()
+  expect(screen.getByText(/follow each trainset/)).toBeInTheDocument()
   fireEvent.click(screen.getByLabelText('Direct trains, seats unknown'))
   expect(screen.queryByText('123M')).not.toBeInTheDocument()
+})
+
+it('says when an estimate follows the trainset from an earlier day', async () => {
+  const seating: FormationsData = { ...formations, formations: [
+    { family: 'S', series: '313-8000', carCount: 3, crossSeatCarCount: 3, layout: 'convertible', verified: true, evidenceUrl: null },
+    { family: 'T', series: '313-2500', carCount: 3, crossSeatCarCount: 0, layout: 'longitudinal', verified: true, evidenceUrl: null },
+  ] }
+  const model = {
+    ...root, method: 'diagram-frequency', minimumObservedDays: 3,
+    trainingDates: ['2026-09-08', '2026-09-09', '2026-09-10'],
+    diagrams: [{ diagramId: 'A1', observedDays: 3, outcomes: [{ families: ['S'], days: 3 }] }],
+    rotation: [{ serviceDate: '2026-09-10', diagrams: [{ diagramId: 'A1', lastSeen: '2026-09-09', outcomes: [
+      { families: ['T'], probability: 0.96 }, { families: ['S'], probability: 0.04 },
+    ] }] }],
+  }
+  const fetcher = mockData(null, '2026-09-10')
+  const original = fetcher.getMockImplementation()!
+  fetcher.mockImplementation(async (input) => {
+    const url = String(input)
+    if (url.endsWith('formation-model.json')) return response(model)
+    if (url.endsWith('formations.json')) return response(seating)
+    return original(input)
+  })
+  render(<App />)
+  expect(await screen.findByText('Probably longitudinal (4% cross)')).toBeInTheDocument()
+  expect(screen.getByRole('heading', { name: 'Formation unknown' })).toBeInTheDocument()
+  expect(screen.getByText('From where trainsets ran up to 2026-09-09, most likely T')).toBeInTheDocument()
+  fireEvent.click(screen.getByRole('button', { name: '日本語' }))
+  expect(screen.getByText('2026-09-09までの各編成の動きから、Tが有力')).toBeInTheDocument()
+  fireEvent.click(screen.getByRole('button', { name: '简中' }))
+  expect(screen.getByText('根据截至 2026-09-09 各编组的运行情况，最可能是 T')).toBeInTheDocument()
 })
 
 it('labels surcharge trains and explains that routes avoid them as connections', async () => {
@@ -174,7 +205,7 @@ it('shows no estimate when the model cannot be loaded', async () => {
   render(<App />)
   expect(await screen.findByText('123M')).toBeInTheDocument()
   expect(screen.queryByText('Estimate')).not.toBeInTheDocument()
-  expect(screen.queryByText(/how often each diagram ran/)).not.toBeInTheDocument()
+  expect(screen.queryByText(/follow each trainset/)).not.toBeInTheDocument()
 })
 
 it('searches Friday’s historical weekday schedule on Saturday', async () => {

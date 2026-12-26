@@ -162,9 +162,10 @@ const CROSS_SEAT_STATUSES = new Set<SeatStatus>(['full_convertible', 'reclining'
 const familyOf = (code: string): string => /^([A-Z]+)/.exec(code)?.[1] ?? code
 
 /**
- * Estimates the chance of cross seats from how often each unassigned diagram ran
- * with each formation family in the archive. Diagrams reported today keep their
- * reported family. Diagrams are treated as independent of one another.
+ * Estimates the chance of cross seats for a segment with unreported diagrams. Each
+ * one uses its rotation estimate for the date, or how often it ran with each
+ * formation family in the archive. Diagrams reported that day keep their reported
+ * family. Diagrams are treated as independent of one another.
  */
 export const predictSegmentFormation = (
   segment: OperationSegment,
@@ -174,13 +175,24 @@ export const predictSegmentFormation = (
 ): FormationPrediction | null => {
   if (segment.diagramIds.length === 0 || model.trainingDates.length === 0) return null
   const assignmentMap = new Map((latest?.assignments ?? []).map((assignment) => [assignment.diagramId, assignment]))
-  const history = new Map(model.diagrams.map((diagram) => [diagram.diagramId, diagram]))
+  // The counts say nothing about dates outside them, such as those before a new operation revision.
+  const counted = !latest || model.trainingDates.includes(latest.serviceDate)
+  const history = new Map((counted ? model.diagrams : []).map((diagram) => [diagram.diagramId, diagram]))
+  const rotationDay = model.rotation?.find((day) => day.serviceDate === latest?.serviceDate)
+  const rotation = new Map((rotationDay?.diagrams ?? []).map((diagram) => [diagram.diagramId, diagram]))
   const choices: Array<Array<{ families: string[]; probability: number }>> = []
   let observedDays = Number.POSITIVE_INFINITY
+  let lastSeen: string | null = null
   for (const diagramId of segment.diagramIds) {
     const current = assignmentMap.get(diagramId)
     if (current?.parseStatus === 'parsed') {
       choices.push([{ families: current.currentUnits.map(familyOf), probability: 1 }])
+      continue
+    }
+    const trail = rotation.get(diagramId)
+    if (trail) {
+      if (lastSeen === null || trail.lastSeen < lastSeen) lastSeen = trail.lastSeen
+      choices.push(trail.outcomes)
       continue
     }
     const record = history.get(diagramId)
@@ -192,7 +204,8 @@ export const predictSegmentFormation = (
     })))
   }
   // Nothing needed predicting: the segment is fully reported, e.g. with unverified F units.
-  if (!Number.isFinite(observedDays)) return null
+  const usesFrequency = Number.isFinite(observedDays)
+  if (!usesFrequency && lastSeen === null) return null
 
   let cross = 0
   let classified = 0
@@ -217,9 +230,14 @@ export const predictSegmentFormation = (
   return {
     crossSeatProbability: cross / classified,
     likelyFamilies: likely.families,
-    observedDays,
-    trainingFrom: model.trainingDates[0],
-    trainingTo: model.trainingDates[model.trainingDates.length - 1],
+    basis: lastSeen !== null && !usesFrequency
+      ? { method: 'rotation', lastSeen }
+      : {
+          method: 'frequency',
+          observedDays,
+          trainingFrom: model.trainingDates[0],
+          trainingTo: model.trainingDates[model.trainingDates.length - 1],
+        },
   }
 }
 

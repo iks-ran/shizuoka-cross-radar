@@ -305,6 +305,12 @@ class JrCentralTests(unittest.TestCase):
         )
         self.assertFalse(result["isFixture"])
         self.assertEqual(result["serviceDate"], "2026-08-26")
+        self.assertNotIn("operationRevision", result)
+        operation["revision"] = "202603"
+        self.assertEqual(
+            JrCentralTimetableSource.parse_response(payload, date(2026, 8, 26), corridor, operation, set())["operationRevision"],
+            "202603",
+        )
         service = result["services"][0]
         self.assertEqual(service["destinationName"]["en"], "Hamamatsu")
         self.assertEqual(service["trainType"], {

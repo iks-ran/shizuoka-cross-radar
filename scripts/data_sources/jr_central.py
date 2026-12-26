@@ -490,6 +490,8 @@ class JrCentralTimetableSource:
 
         services.sort(key=departure_sort_key)
         updated_at = datetime.strptime(raw_updated_at, "%Y%m%d%H%M%S").replace(tzinfo=TOKYO)
+        # Estimates learn the diagram order only from dates that share this revision.
+        revision = operation.get("revision")
         return {
             "schemaVersion": 1,
             "timeZone": "Asia/Tokyo",
@@ -502,6 +504,7 @@ class JrCentralTimetableSource:
                 "isMock": False,
             },
             "isFixture": False,
+            **({"operationRevision": revision} if revision else {}),
             "stations": stations,
             "services": services,
         }
