@@ -308,13 +308,13 @@
     },
     {
       "diagramId": "A32",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
             "T"
           ],
-          "days": 19
+          "days": 20
         },
         {
           "families": [
@@ -692,7 +692,7 @@
     },
     {
       "diagramId": "A58",
-      "observedDays": 29,
+      "observedDays": 30,
       "outcomes": [
         {
           "families": [
@@ -704,7 +704,7 @@
           "families": [
             "S"
           ],
-          "days": 9
+          "days": 10
         },
         {
           "families": [
@@ -1791,13 +1791,13 @@
     },
     {
       "diagramId": "A710",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
             "F"
           ],
-          "days": 28
+          "days": 29
         }
       ]
     },
