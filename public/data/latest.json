@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2026-12-26",
-  "updatedAt": "2026-12-26T11:13:24+09:00",
+  "updatedAt": "2026-12-26T12:00:21+09:00",
   "source": {
     "id": "tokaido-shizuoka",
     "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -15,6 +15,14 @@
       "rawFormation": "V10",
       "currentUnits": [
         "V10"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A144",
+      "rawFormation": "V12",
+      "currentUnits": [
+        "V12"
       ],
       "parseStatus": "parsed"
     },
@@ -163,10 +171,26 @@
       "parseStatus": "parsed"
     },
     {
+      "diagramId": "A35",
+      "rawFormation": "N10",
+      "currentUnits": [
+        "N10"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
       "diagramId": "A36",
       "rawFormation": "T15",
       "currentUnits": [
         "T15"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A37",
+      "rawFormation": "T12",
+      "currentUnits": [
+        "T12"
       ],
       "parseStatus": "parsed"
     },
@@ -187,10 +211,42 @@
       "parseStatus": "parsed"
     },
     {
+      "diagramId": "A40",
+      "rawFormation": "T13",
+      "currentUnits": [
+        "T13"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A52",
+      "rawFormation": "N6",
+      "currentUnits": [
+        "N6"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
       "diagramId": "A53",
       "rawFormation": "N3",
       "currentUnits": [
         "N3"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A55",
+      "rawFormation": "N8",
+      "currentUnits": [
+        "N8"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A56",
+      "rawFormation": "N4",
+      "currentUnits": [
+        "N4"
       ],
       "parseStatus": "parsed"
     },
@@ -207,6 +263,14 @@
       "rawFormation": "U5",
       "currentUnits": [
         "U5"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A64",
+      "rawFormation": "U16",
+      "currentUnits": [
+        "U16"
       ],
       "parseStatus": "parsed"
     },
@@ -255,6 +319,14 @@
       "rawFormation": "U2",
       "currentUnits": [
         "U2"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A706",
+      "rawFormation": "F12",
+      "currentUnits": [
+        "F12"
       ],
       "parseStatus": "parsed"
     },
