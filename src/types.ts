@@ -54,6 +54,8 @@ export interface TimetableData {
   updatedAt: string | null
   source: DataSource
   isFixture: boolean
+  /** Operation-table revision (YYYYMM); absent in bundles collected before it was recorded. */
+  operationRevision?: string
   stations: Station[]
   services: TrainService[]
 }
@@ -145,6 +147,19 @@ export interface FormationModelDiagram {
   }>
 }
 
+/** One date's unreported diagrams, estimated from where trainsets ran on earlier dates. */
+export interface RotationDay {
+  serviceDate: string
+  diagrams: Array<{
+    diagramId: string
+    lastSeen: string
+    outcomes: Array<{
+      families: string[]
+      probability: number
+    }>
+  }>
+}
+
 export interface FormationModelData {
   schemaVersion: 1
   timeZone: 'Asia/Tokyo'
@@ -152,14 +167,17 @@ export interface FormationModelData {
   minimumObservedDays: number
   trainingDates: string[]
   diagrams: FormationModelDiagram[]
+  /** Absent in files published before rotation estimates existed. */
+  rotation?: RotationDay[]
 }
 
 export interface FormationPrediction {
   crossSeatProbability: number
   likelyFamilies: string[]
-  observedDays: number
-  trainingFrom: string
-  trainingTo: string
+  /** Frequency is named when any diagram of the train had no trail to follow. */
+  basis:
+    | { method: 'rotation'; lastSeen: string }
+    | { method: 'frequency'; observedDays: number; trainingFrom: string; trainingTo: string }
 }
 
 export interface FormationSummary {

@@ -69,7 +69,8 @@ const loadFormationModel = async (fetcher: typeof fetch): Promise<FormationModel
     const model = await loadJson<FormationModelData>('formation-model.json', fetcher)
     validateRoot(model, 'formation-model.json')
     if (model.method !== 'diagram-frequency' || !Number.isInteger(model.minimumObservedDays) ||
-        !Array.isArray(model.trainingDates) || !Array.isArray(model.diagrams)) {
+        !Array.isArray(model.trainingDates) || !Array.isArray(model.diagrams) ||
+        (model.rotation !== undefined && !Array.isArray(model.rotation))) {
       throw new Error('Unsupported formation model')
     }
     return model

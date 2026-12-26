@@ -104,6 +104,11 @@ def validate_timetable(data: Any) -> None:
         except (TypeError, ValueError) as exc:
             raise ValidationError("live timetable updatedAt is invalid") from exc
 
+    if "operationRevision" in data:
+        # Optional: bundles archived before the revision was recorded omit it.
+        revision = data["operationRevision"]
+        _require(isinstance(revision, str) and re.fullmatch(r"\d{6}", revision) is not None, "invalid timetable operationRevision")
+
     source = data.get("source")
     _require(isinstance(source, dict), "timetable source must be an object")
     _require(isinstance(source.get("id"), str) and source["id"], "timetable source id is required")

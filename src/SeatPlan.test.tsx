@@ -2,7 +2,7 @@ import { render } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import { labelRows } from './LineParts'
 import { SeatPlan, planUnits } from './SeatPlan'
-import type { FormationDefinition, FormationSummary } from './types'
+import type { FormationDefinition, FormationPrediction, FormationSummary } from './types'
 
 const definition = (family: string, carCount: number, layout: FormationDefinition['layout'], verified = true): FormationDefinition => ({
   family,
@@ -32,12 +32,10 @@ const summary = (fields: Partial<FormationSummary>): FormationSummary => ({
   ...fields,
 })
 
-const prediction = {
+const prediction: FormationPrediction = {
   crossSeatProbability: 0.9,
   likelyFamilies: ['K', 'W'],
-  observedDays: 29,
-  trainingFrom: '2026-11-26',
-  trainingTo: '2026-12-25',
+  basis: { method: 'rotation', lastSeen: '2026-12-25' },
 }
 
 describe('planUnits', () => {

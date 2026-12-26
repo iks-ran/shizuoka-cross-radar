@@ -83,6 +83,8 @@ const predictionMessage = (prediction: FormationPrediction): MessageKey =>
 
 function PredictionNote({ prediction, locale }: { prediction: FormationPrediction; locale: Locale }) {
   const t = (key: MessageKey, values?: Record<string, string | number>) => translate(locale, key, values)
+  const { basis } = prediction
+  const formation = prediction.likelyFamilies.join(' + ')
   return (
     <div className="prediction-note">
       <p className="prediction-headline">
@@ -90,12 +92,14 @@ function PredictionNote({ prediction, locale }: { prediction: FormationPredictio
         <strong>{t(predictionMessage(prediction), { percent: predictionPercent(prediction) })}</strong>
       </p>
       <p className="prediction-basis">
-        {t('predictionBasis', {
-          days: prediction.observedDays,
-          from: prediction.trainingFrom,
-          to: prediction.trainingTo,
-          formation: prediction.likelyFamilies.join(' + '),
-        })}
+        {basis.method === 'rotation'
+          ? t('predictionRotation', { date: basis.lastSeen, formation })
+          : t('predictionBasis', {
+              days: basis.observedDays,
+              from: basis.trainingFrom,
+              to: basis.trainingTo,
+              formation,
+            })}
       </p>
     </div>
   )
