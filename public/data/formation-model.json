@@ -259,13 +259,13 @@
     },
     {
       "diagramId": "A30",
-      "observedDays": 27,
+      "observedDays": 28,
       "outcomes": [
         {
           "families": [
             "T"
           ],
-          "days": 19
+          "days": 20
         },
         {
           "families": [
@@ -4201,30 +4201,6 @@
     {
       "serviceDate": "2026-12-26",
       "diagrams": [
-        {
-          "diagramId": "A30",
-          "lastSeen": "2026-12-25",
-          "outcomes": [
-            {
-              "families": [
-                "T"
-              ],
-              "probability": 0.953
-            },
-            {
-              "families": [
-                "N"
-              ],
-              "probability": 0.03
-            },
-            {
-              "families": [
-                "S"
-              ],
-              "probability": 0.018
-            }
-          ]
-        },
         {
           "diagramId": "A34",
           "lastSeen": "2026-12-25",
