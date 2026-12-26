@@ -175,8 +175,8 @@ export const predictSegmentFormation = (
 ): FormationPrediction | null => {
   if (segment.diagramIds.length === 0 || model.trainingDates.length === 0) return null
   const assignmentMap = new Map((latest?.assignments ?? []).map((assignment) => [assignment.diagramId, assignment]))
-  // The counts say nothing about dates outside them, such as those before a new operation revision.
-  const counted = !latest || model.trainingDates.includes(latest.serviceDate)
+  // Earlier dates belong to a previous operation revision, whose diagrams the counts don't describe.
+  const counted = !latest || latest.serviceDate >= model.trainingDates[0]
   const history = new Map((counted ? model.diagrams : []).map((diagram) => [diagram.diagramId, diagram]))
   const rotationDay = model.rotation?.find((day) => day.serviceDate === latest?.serviceDate)
   const rotation = new Map((rotationDay?.diagrams ?? []).map((diagram) => [diagram.diagramId, diagram]))

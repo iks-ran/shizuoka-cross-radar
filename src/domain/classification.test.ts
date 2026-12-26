@@ -502,7 +502,7 @@ describe('archive formation predictions', () => {
     expect(predictSegmentFormation(segment(['A21']), reported, definitions, rotated)).toBeNull()
   })
 
-  it('does not apply the counts to dates they do not cover', () => {
+  it('does not apply the counts to dates before a new operation revision', () => {
     const oldRevision = { ...latest([]), serviceDate: '2026-10-01' }
     expect(predictSegmentFormation(segment(['A21']), oldRevision, definitions, mixed313)).toBeNull()
   })
