@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-26",
-    "updatedAt": "2026-12-26T13:35:12+09:00",
+    "updatedAt": "2026-12-26T14:05:14+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -13,6 +13,7 @@
       "isMock": false
     },
     "isFixture": false,
+    "operationRevision": "202603",
     "stations": [
       {
         "id": "toyohashi",
@@ -54572,7 +54573,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-26",
-    "updatedAt": "2026-12-26T13:00:02+09:00",
+    "updatedAt": "2026-12-26T14:00:02+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
