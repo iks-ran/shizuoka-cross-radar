@@ -68,13 +68,13 @@
     },
     {
       "diagramId": "A22",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
             "T"
           ],
-          "days": 19
+          "days": 20
         },
         {
           "families": [
@@ -242,13 +242,13 @@
           "families": [
             "T"
           ],
-          "days": 22
+          "days": 23
         },
         {
           "families": [
             "N"
           ],
-          "days": 5
+          "days": 4
         },
         {
           "families": [
@@ -404,13 +404,13 @@
     },
     {
       "diagramId": "A36",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
             "T"
           ],
-          "days": 19
+          "days": 20
         },
         {
           "families": [
