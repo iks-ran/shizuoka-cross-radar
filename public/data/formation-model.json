@@ -404,7 +404,7 @@
     },
     {
       "diagramId": "A36",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
@@ -416,7 +416,7 @@
           "families": [
             "N"
           ],
-          "days": 6
+          "days": 7
         },
         {
           "families": [
@@ -4377,19 +4377,19 @@
               "families": [
                 "T"
               ],
-              "probability": 0.856
+              "probability": 0.885
             },
             {
               "families": [
                 "N"
               ],
-              "probability": 0.095
+              "probability": 0.059
             },
             {
               "families": [
                 "S"
               ],
-              "probability": 0.05
+              "probability": 0.056
             }
           ]
         },
@@ -4545,19 +4545,19 @@
               "families": [
                 "T"
               ],
-              "probability": 0.803
+              "probability": 0.835
             },
             {
               "families": [
                 "N"
               ],
-              "probability": 0.154
+              "probability": 0.12
             },
             {
               "families": [
                 "S"
               ],
-              "probability": 0.043
+              "probability": 0.046
             }
           ]
         },
@@ -4702,30 +4702,6 @@
                 "S"
               ],
               "probability": 0.005
-            }
-          ]
-        },
-        {
-          "diagramId": "A36",
-          "lastSeen": "2026-12-26",
-          "outcomes": [
-            {
-              "families": [
-                "N"
-              ],
-              "probability": 0.86
-            },
-            {
-              "families": [
-                "T"
-              ],
-              "probability": 0.138
-            },
-            {
-              "families": [
-                "S"
-              ],
-              "probability": 0.003
             }
           ]
         },
