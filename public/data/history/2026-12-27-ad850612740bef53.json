@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-27",
-    "updatedAt": "2026-12-27T16:05:16+09:00",
+    "updatedAt": "2026-12-27T16:34:55+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -54177,7 +54177,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-27",
-    "updatedAt": "2026-12-27T16:04:55+09:00",
+    "updatedAt": "2026-12-27T16:27:20+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -54198,6 +54198,22 @@
         "rawFormation": "V12",
         "currentUnits": [
           "V12"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A149",
+        "rawFormation": "V5",
+        "currentUnits": [
+          "V5"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A151",
+        "rawFormation": "V2",
+        "currentUnits": [
+          "V2"
         ],
         "parseStatus": "parsed"
       },
@@ -54274,6 +54290,14 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A62",
+        "rawFormation": "U4",
+        "currentUnits": [
+          "U4"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A63",
         "rawFormation": "U8",
         "currentUnits": [
@@ -54302,6 +54326,22 @@
         "rawFormation": "F11",
         "currentUnits": [
           "F11"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A705",
+        "rawFormation": "F5",
+        "currentUnits": [
+          "F5"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A706",
+        "rawFormation": "F1",
+        "currentUnits": [
+          "F1"
         ],
         "parseStatus": "parsed"
       },
@@ -54361,6 +54401,15 @@
         "currentUnits": [
           "W4",
           "L3"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A85",
+        "rawFormation": "L7/K7",
+        "currentUnits": [
+          "L7",
+          "K7"
         ],
         "parseStatus": "parsed"
       },
