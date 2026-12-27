@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2026-12-27",
-  "updatedAt": "2026-12-27T21:04:59+09:00",
+  "updatedAt": "2026-12-27T21:35:02+09:00",
   "source": {
     "id": "jr-central",
     "label": "JR Central conventional-line train information",
@@ -50289,89 +50289,6 @@
               "family": "U"
             }
           ]
-        }
-      ],
-      "trainType": {
-        "code": "local",
-        "name": {
-          "ja": "普通",
-          "en": "Local",
-          "zhCN": "Local"
-        }
-      }
-    },
-    {
-      "id": "jrcentral-2026122710101831203540-183m",
-      "trainNumber": "183M",
-      "destinationStationId": "shimada",
-      "destinationName": {
-        "ja": "島田",
-        "en": "Shimada",
-        "zhCN": "Shimada"
-      },
-      "direction": "westbound",
-      "serviceDays": [
-        "all"
-      ],
-      "stops": [
-        {
-          "stationId": "shizuoka",
-          "arrival": null,
-          "departure": "22:24",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "abekawa",
-          "arrival": "22:29",
-          "departure": "22:29",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "mochimune",
-          "arrival": "22:31",
-          "departure": "22:32",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "yaizu",
-          "arrival": "22:37",
-          "departure": "22:37",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "nishiyaizu",
-          "arrival": "22:41",
-          "departure": "22:41",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "fujieda",
-          "arrival": "22:44",
-          "departure": "22:44",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "rokugo",
-          "arrival": "22:48",
-          "departure": "22:49",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "shimada",
-          "arrival": "22:53",
-          "departure": null,
-          "dayOffset": 0
-        }
-      ],
-      "operationSegments": [
-        {
-          "fromStationId": "shizuoka",
-          "toStationId": "shimada",
-          "diagramIds": [
-            "A54",
-            "A57"
-          ],
-          "plannedFormations": []
         }
       ],
       "trainType": {
