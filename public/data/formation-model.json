@@ -933,7 +933,7 @@
     },
     {
       "diagramId": "A82",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
@@ -954,7 +954,7 @@
             "L",
             "W"
           ],
-          "days": 5
+          "days": 6
         },
         {
           "families": [
@@ -5186,54 +5186,6 @@
           ]
         },
         {
-          "diagramId": "A82",
-          "lastSeen": "2026-12-25",
-          "outcomes": [
-            {
-              "families": [
-                "L",
-                "W"
-              ],
-              "probability": 0.897
-            },
-            {
-              "families": [
-                "W",
-                "W"
-              ],
-              "probability": 0.051
-            },
-            {
-              "families": [
-                "K",
-                "W"
-              ],
-              "probability": 0.021
-            },
-            {
-              "families": [
-                "K",
-                "K"
-              ],
-              "probability": 0.016
-            },
-            {
-              "families": [
-                "K",
-                "L"
-              ],
-              "probability": 0.01
-            },
-            {
-              "families": [
-                "L",
-                "L"
-              ],
-              "probability": 0.005
-            }
-          ]
-        },
-        {
           "diagramId": "A83",
           "lastSeen": "2026-12-26",
           "outcomes": [
@@ -5338,32 +5290,32 @@
                 "K",
                 "L"
               ],
-              "probability": 0.932
+              "probability": 0.935
             },
             {
               "families": [
                 "K",
                 "W"
               ],
-              "probability": 0.031
-            },
-            {
-              "families": [
-                "L",
-                "W"
-              ],
-              "probability": 0.022
+              "probability": 0.037
             },
             {
               "families": [
                 "K",
                 "K"
               ],
-              "probability": 0.006
+              "probability": 0.009
             },
             {
               "families": [
                 "W",
+                "W"
+              ],
+              "probability": 0.009
+            },
+            {
+              "families": [
+                "L",
                 "W"
               ],
               "probability": 0.006
@@ -5373,7 +5325,7 @@
                 "L",
                 "L"
               ],
-              "probability": 0.003
+              "probability": 0.004
             }
           ]
         },
