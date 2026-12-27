@@ -476,13 +476,13 @@
     },
     {
       "diagramId": "A39",
-      "observedDays": 28,
+      "observedDays": 29,
       "outcomes": [
         {
           "families": [
             "T"
           ],
-          "days": 19
+          "days": 20
         },
         {
           "families": [
@@ -4672,30 +4672,6 @@
                 "N"
               ],
               "probability": 0.009
-            },
-            {
-              "families": [
-                "S"
-              ],
-              "probability": 0.004
-            }
-          ]
-        },
-        {
-          "diagramId": "A39",
-          "lastSeen": "2026-12-26",
-          "outcomes": [
-            {
-              "families": [
-                "T"
-              ],
-              "probability": 0.989
-            },
-            {
-              "families": [
-                "N"
-              ],
-              "probability": 0.008
             },
             {
               "families": [
