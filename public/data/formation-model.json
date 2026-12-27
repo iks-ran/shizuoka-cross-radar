@@ -908,13 +908,13 @@
     },
     {
       "diagramId": "A75",
-      "observedDays": 29,
+      "observedDays": 30,
       "outcomes": [
         {
           "families": [
             "U"
           ],
-          "days": 29
+          "days": 30
         }
       ]
     },
@@ -5175,18 +5175,6 @@
         },
         {
           "diagramId": "A74",
-          "lastSeen": "2026-12-26",
-          "outcomes": [
-            {
-              "families": [
-                "U"
-              ],
-              "probability": 1.0
-            }
-          ]
-        },
-        {
-          "diagramId": "A75",
           "lastSeen": "2026-12-26",
           "outcomes": [
             {
