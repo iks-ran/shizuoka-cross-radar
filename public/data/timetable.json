@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2026-12-27",
-  "updatedAt": "2026-12-27T20:35:02+09:00",
+  "updatedAt": "2026-12-27T21:04:59+09:00",
   "source": {
     "id": "jr-central",
     "label": "JR Central conventional-line train information",
@@ -39939,11 +39939,11 @@
     {
       "id": "jrcentral-2026122710154921200010-5492m",
       "trainNumber": "5492M",
-      "destinationStationId": "atami",
+      "destinationStationId": "mishima",
       "destinationName": {
-        "ja": "熱海",
-        "en": "Atami",
-        "zhCN": "Atami"
+        "ja": "三島",
+        "en": "Mishima",
+        "zhCN": "Mishima"
       },
       "direction": "eastbound",
       "serviceDays": [
@@ -40145,18 +40145,6 @@
         {
           "stationId": "mishima",
           "arrival": "19:59",
-          "departure": "20:00",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kannami",
-          "arrival": "20:05",
-          "departure": "20:05",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "atami",
-          "arrival": "20:14",
           "departure": null,
           "dayOffset": 0
         }
@@ -40164,7 +40152,7 @@
       "operationSegments": [
         {
           "fromStationId": "hamamatsu",
-          "toStationId": "atami",
+          "toStationId": "mishima",
           "diagramIds": [
             "A33",
             "A56"
@@ -47133,251 +47121,6 @@
       }
     },
     {
-      "id": "jrcentral-2026122710104931203360-493m",
-      "trainNumber": "493M",
-      "destinationStationId": "hamamatsu",
-      "destinationName": {
-        "ja": "浜松",
-        "en": "Hamamatsu",
-        "zhCN": "Hamamatsu"
-      },
-      "direction": "westbound",
-      "serviceDays": [
-        "all"
-      ],
-      "stops": [
-        {
-          "stationId": "atami",
-          "arrival": null,
-          "departure": "20:27",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kannami",
-          "arrival": "20:34",
-          "departure": "20:34",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "mishima",
-          "arrival": "20:39",
-          "departure": "20:39",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "numazu",
-          "arrival": "20:45",
-          "departure": "20:48",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "katahama",
-          "arrival": "20:52",
-          "departure": "20:52",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "hara",
-          "arrival": "20:55",
-          "departure": "20:55",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "higashitagonoura",
-          "arrival": "21:00",
-          "departure": "21:01",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "yoshiwara",
-          "arrival": "21:05",
-          "departure": "21:05",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "fuji",
-          "arrival": "21:09",
-          "departure": "21:10",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "fujikawa",
-          "arrival": "21:13",
-          "departure": "21:13",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "shinkambara",
-          "arrival": "21:16",
-          "departure": "21:16",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kambara",
-          "arrival": "21:19",
-          "departure": "21:19",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "yui",
-          "arrival": "21:22",
-          "departure": "21:23",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "okitsu",
-          "arrival": "21:28",
-          "departure": "21:28",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "shimizu",
-          "arrival": "21:32",
-          "departure": "21:32",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kusanagi",
-          "arrival": "21:36",
-          "departure": "21:37",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "higashishizuoka",
-          "arrival": "21:40",
-          "departure": "21:40",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "shizuoka",
-          "arrival": "21:43",
-          "departure": "21:44",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "abekawa",
-          "arrival": "21:48",
-          "departure": "21:48",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "mochimune",
-          "arrival": "21:50",
-          "departure": "21:51",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "yaizu",
-          "arrival": "21:56",
-          "departure": "21:56",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "nishiyaizu",
-          "arrival": "21:59",
-          "departure": "21:59",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "fujieda",
-          "arrival": "22:02",
-          "departure": "22:03",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "rokugo",
-          "arrival": "22:06",
-          "departure": "22:07",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "shimada",
-          "arrival": "22:09",
-          "departure": "22:10",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kanaya",
-          "arrival": "22:14",
-          "departure": "22:14",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kikugawa",
-          "arrival": "22:22",
-          "departure": "22:22",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kakegawa",
-          "arrival": "22:28",
-          "departure": "22:28",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "aino",
-          "arrival": "22:32",
-          "departure": "22:32",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "fukuroi",
-          "arrival": "22:35",
-          "departure": "22:36",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "mikuriya",
-          "arrival": "22:39",
-          "departure": "22:40",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "iwata",
-          "arrival": "22:43",
-          "departure": "22:43",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "toyodacho",
-          "arrival": "22:46",
-          "departure": "22:46",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "tenryugawa",
-          "arrival": "22:49",
-          "departure": "22:49",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "hamamatsu",
-          "arrival": "22:54",
-          "departure": null,
-          "dayOffset": 0
-        }
-      ],
-      "operationSegments": [
-        {
-          "fromStationId": "atami",
-          "toStationId": "hamamatsu",
-          "diagramIds": [
-            "A33",
-            "A56"
-          ],
-          "plannedFormations": []
-        }
-      ],
-      "trainType": {
-        "code": "local",
-        "name": {
-          "ja": "普通",
-          "en": "Local",
-          "zhCN": "Local"
-        }
-      }
-    },
-    {
       "id": "jrcentral-2026122710119361200100-1936m",
       "trainNumber": "1936M",
       "destinationStationId": "mishima",
@@ -47929,6 +47672,239 @@
           "toStationId": "hamamatsu",
           "diagramIds": [
             "A89"
+          ],
+          "plannedFormations": []
+        }
+      ],
+      "trainType": {
+        "code": "local",
+        "name": {
+          "ja": "普通",
+          "en": "Local",
+          "zhCN": "Local"
+        }
+      }
+    },
+    {
+      "id": "jrcentral-2026122710104931203360-493m",
+      "trainNumber": "493M",
+      "destinationStationId": "hamamatsu",
+      "destinationName": {
+        "ja": "浜松",
+        "en": "Hamamatsu",
+        "zhCN": "Hamamatsu"
+      },
+      "direction": "westbound",
+      "serviceDays": [
+        "all"
+      ],
+      "stops": [
+        {
+          "stationId": "mishima",
+          "arrival": null,
+          "departure": "20:39",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "numazu",
+          "arrival": "20:45",
+          "departure": "20:48",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "katahama",
+          "arrival": "20:52",
+          "departure": "20:52",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "hara",
+          "arrival": "20:55",
+          "departure": "20:55",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "higashitagonoura",
+          "arrival": "21:00",
+          "departure": "21:01",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "yoshiwara",
+          "arrival": "21:05",
+          "departure": "21:05",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "fuji",
+          "arrival": "21:09",
+          "departure": "21:10",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "fujikawa",
+          "arrival": "21:13",
+          "departure": "21:13",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "shinkambara",
+          "arrival": "21:16",
+          "departure": "21:16",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "kambara",
+          "arrival": "21:19",
+          "departure": "21:19",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "yui",
+          "arrival": "21:22",
+          "departure": "21:23",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "okitsu",
+          "arrival": "21:28",
+          "departure": "21:28",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "shimizu",
+          "arrival": "21:32",
+          "departure": "21:32",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "kusanagi",
+          "arrival": "21:36",
+          "departure": "21:37",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "higashishizuoka",
+          "arrival": "21:40",
+          "departure": "21:40",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "shizuoka",
+          "arrival": "21:43",
+          "departure": "21:44",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "abekawa",
+          "arrival": "21:48",
+          "departure": "21:48",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "mochimune",
+          "arrival": "21:50",
+          "departure": "21:51",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "yaizu",
+          "arrival": "21:56",
+          "departure": "21:56",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "nishiyaizu",
+          "arrival": "21:59",
+          "departure": "21:59",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "fujieda",
+          "arrival": "22:02",
+          "departure": "22:03",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "rokugo",
+          "arrival": "22:06",
+          "departure": "22:07",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "shimada",
+          "arrival": "22:09",
+          "departure": "22:10",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "kanaya",
+          "arrival": "22:14",
+          "departure": "22:14",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "kikugawa",
+          "arrival": "22:22",
+          "departure": "22:22",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "kakegawa",
+          "arrival": "22:28",
+          "departure": "22:28",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "aino",
+          "arrival": "22:32",
+          "departure": "22:32",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "fukuroi",
+          "arrival": "22:35",
+          "departure": "22:36",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "mikuriya",
+          "arrival": "22:39",
+          "departure": "22:40",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "iwata",
+          "arrival": "22:43",
+          "departure": "22:43",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "toyodacho",
+          "arrival": "22:46",
+          "departure": "22:46",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "tenryugawa",
+          "arrival": "22:49",
+          "departure": "22:49",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "hamamatsu",
+          "arrival": "22:54",
+          "departure": null,
+          "dayOffset": 0
+        }
+      ],
+      "operationSegments": [
+        {
+          "fromStationId": "mishima",
+          "toStationId": "hamamatsu",
+          "diagramIds": [
+            "A33",
+            "A56"
           ],
           "plannedFormations": []
         }
