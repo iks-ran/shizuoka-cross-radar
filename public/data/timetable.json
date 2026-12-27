@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2026-12-27",
-  "updatedAt": "2026-12-27T22:05:02+09:00",
+  "updatedAt": "2026-12-27T22:35:00+09:00",
   "source": {
     "id": "jr-central",
     "label": "JR Central conventional-line train information",
@@ -46474,11 +46474,11 @@
     {
       "id": "jrcentral-2026122710104911203360-491m",
       "trainNumber": "491M",
-      "destinationStationId": "shimada",
+      "destinationStationId": "shizuoka",
       "destinationName": {
-        "ja": "島田",
-        "en": "Shimada",
-        "zhCN": "Shimada"
+        "ja": "静岡",
+        "en": "Shizuoka",
+        "zhCN": "Shizuoka"
       },
       "direction": "westbound",
       "serviceDays": [
@@ -46590,48 +46590,6 @@
         {
           "stationId": "shizuoka",
           "arrival": "21:24",
-          "departure": "21:31",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "abekawa",
-          "arrival": "21:35",
-          "departure": "21:35",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "mochimune",
-          "arrival": "21:38",
-          "departure": "21:38",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "yaizu",
-          "arrival": "21:44",
-          "departure": "21:44",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "nishiyaizu",
-          "arrival": "21:47",
-          "departure": "21:47",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "fujieda",
-          "arrival": "21:51",
-          "departure": "21:51",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "rokugo",
-          "arrival": "21:55",
-          "departure": "21:55",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "shimada",
-          "arrival": "21:59",
           "departure": null,
           "dayOffset": 0
         }
@@ -46639,7 +46597,7 @@
       "operationSegments": [
         {
           "fromStationId": "atami",
-          "toStationId": "shimada",
+          "toStationId": "shizuoka",
           "diagramIds": [
             "A85"
           ],
