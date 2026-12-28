@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-28",
-    "updatedAt": "2026-12-28T09:35:15+09:00",
+    "updatedAt": "2026-12-28T10:04:55+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -56806,7 +56806,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-28",
-    "updatedAt": "2026-12-28T09:25:09+09:00",
+    "updatedAt": "2026-12-28T10:01:56+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -56831,6 +56831,22 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A150",
+        "rawFormation": "V5",
+        "currentUnits": [
+          "V5"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A22",
+        "rawFormation": "T7",
+        "currentUnits": [
+          "T7"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A24",
         "rawFormation": "T14",
         "currentUnits": [
@@ -56851,6 +56867,14 @@
         "rawFormation": "N1",
         "currentUnits": [
           "N1"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A27",
+        "rawFormation": "T10",
+        "currentUnits": [
+          "T10"
         ],
         "parseStatus": "parsed"
       },
@@ -56887,6 +56911,14 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A36",
+        "rawFormation": "T9",
+        "currentUnits": [
+          "T9"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A38",
         "rawFormation": "T15",
         "currentUnits": [
@@ -56907,6 +56939,22 @@
         "rawFormation": "T6",
         "currentUnits": [
           "T6"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A41",
+        "rawFormation": "N7",
+        "currentUnits": [
+          "N7"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A51",
+        "rawFormation": "S1",
+        "currentUnits": [
+          "S1"
         ],
         "parseStatus": "parsed"
       },
@@ -56999,6 +57047,33 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A82",
+        "rawFormation": "W8/W3",
+        "currentUnits": [
+          "W8",
+          "W3"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A83",
+        "rawFormation": "W7/L4",
+        "currentUnits": [
+          "W7",
+          "L4"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A84",
+        "rawFormation": "L2/W5",
+        "currentUnits": [
+          "L2",
+          "W5"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A86",
         "rawFormation": "L7/K7",
         "currentUnits": [
@@ -57022,6 +57097,15 @@
         "currentUnits": [
           "K4",
           "W9"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A90",
+        "rawFormation": "K8/W1",
+        "currentUnits": [
+          "K8",
+          "W1"
         ],
         "parseStatus": "parsed"
       }
