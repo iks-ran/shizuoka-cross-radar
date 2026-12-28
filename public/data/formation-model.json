@@ -800,13 +800,13 @@
     },
     {
       "diagramId": "A66",
-      "observedDays": 16,
+      "observedDays": 17,
       "outcomes": [
         {
           "families": [
             "U"
           ],
-          "days": 16
+          "days": 17
         }
       ]
     },
