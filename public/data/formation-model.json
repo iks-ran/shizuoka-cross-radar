@@ -1173,7 +1173,7 @@
     },
     {
       "diagramId": "A87",
-      "observedDays": 29,
+      "observedDays": 30,
       "outcomes": [
         {
           "families": [
@@ -1184,17 +1184,17 @@
         },
         {
           "families": [
-            "W",
-            "W"
+            "K",
+            "K"
           ],
           "days": 5
         },
         {
           "families": [
-            "K",
-            "K"
+            "W",
+            "W"
           ],
-          "days": 4
+          "days": 5
         },
         {
           "families": [
@@ -5302,54 +5302,6 @@
                 "L"
               ],
               "probability": 0.005
-            }
-          ]
-        },
-        {
-          "diagramId": "A87",
-          "lastSeen": "2026-12-27",
-          "outcomes": [
-            {
-              "families": [
-                "K",
-                "K"
-              ],
-              "probability": 0.97
-            },
-            {
-              "families": [
-                "K",
-                "W"
-              ],
-              "probability": 0.012
-            },
-            {
-              "families": [
-                "W",
-                "W"
-              ],
-              "probability": 0.006
-            },
-            {
-              "families": [
-                "K",
-                "L"
-              ],
-              "probability": 0.005
-            },
-            {
-              "families": [
-                "L",
-                "W"
-              ],
-              "probability": 0.005
-            },
-            {
-              "families": [
-                "L",
-                "L"
-              ],
-              "probability": 0.002
             }
           ]
         },
