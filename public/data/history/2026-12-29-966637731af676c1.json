@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-29",
-    "updatedAt": "2026-12-29T10:34:57+09:00",
+    "updatedAt": "2026-12-29T11:05:00+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -57280,7 +57280,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-29",
-    "updatedAt": "2026-12-29T10:32:13+09:00",
+    "updatedAt": "2026-12-29T11:05:18+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -57521,6 +57521,14 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A706",
+        "rawFormation": "F11",
+        "currentUnits": [
+          "F11"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A707",
         "rawFormation": "F5",
         "currentUnits": [
@@ -57549,6 +57557,14 @@
         "rawFormation": "U7",
         "currentUnits": [
           "U7"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A710",
+        "rawFormation": "F3",
+        "currentUnits": [
+          "F3"
         ],
         "parseStatus": "parsed"
       },
@@ -57599,6 +57615,15 @@
         "currentUnits": [
           "L2",
           "W5"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A86",
+        "rawFormation": "W4/K1",
+        "currentUnits": [
+          "W4",
+          "K1"
         ],
         "parseStatus": "parsed"
       },
