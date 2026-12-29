@@ -1102,17 +1102,17 @@
         },
         {
           "families": [
-            "L",
-            "W"
-          ],
-          "days": 4
-        },
-        {
-          "families": [
             "W",
             "W"
           ],
-          "days": 4
+          "days": 5
+        },
+        {
+          "families": [
+            "L",
+            "W"
+          ],
+          "days": 3
         },
         {
           "families": [
