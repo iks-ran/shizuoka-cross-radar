@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-29",
-    "updatedAt": "2026-12-29T10:05:01+09:00",
+    "updatedAt": "2026-12-29T10:31:29+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -57280,7 +57280,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-29",
-    "updatedAt": "2026-12-29T10:04:47+09:00",
+    "updatedAt": "2026-12-29T10:25:25+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -57289,10 +57289,26 @@
     },
     "assignments": [
       {
+        "diagramId": "A144",
+        "rawFormation": "V3",
+        "currentUnits": [
+          "V3"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A147",
         "rawFormation": "V12",
         "currentUnits": [
           "V12"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A149",
+        "rawFormation": "L6",
+        "currentUnits": [
+          "L6"
         ],
         "parseStatus": "parsed"
       },
@@ -57377,6 +57393,14 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A34",
+        "rawFormation": "S2",
+        "currentUnits": [
+          "S2"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A35",
         "rawFormation": "T1",
         "currentUnits": [
@@ -57457,6 +57481,14 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A65",
+        "rawFormation": "U8",
+        "currentUnits": [
+          "U8"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A68",
         "rawFormation": "U9",
         "currentUnits": [
@@ -57469,6 +57501,14 @@
         "rawFormation": "F13",
         "currentUnits": [
           "F13"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A705",
+        "rawFormation": "F6",
+        "currentUnits": [
+          "F6"
         ],
         "parseStatus": "parsed"
       },
