@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2026-12-30",
-  "updatedAt": "2026-12-30T18:05:14+09:00",
+  "updatedAt": "2026-12-30T18:35:10+09:00",
   "source": {
     "id": "jr-central",
     "label": "JR Central conventional-line train information",
@@ -44969,57 +44969,6 @@
             "A34"
           ],
           "plannedFormations": []
-        }
-      ],
-      "trainType": {
-        "code": "local",
-        "name": {
-          "ja": "普通",
-          "en": "Local",
-          "zhCN": "Local"
-        }
-      }
-    },
-    {
-      "id": "jrcentral-2026123010125701203400-2257m",
-      "trainNumber": "2257M",
-      "destinationStationId": "numazu",
-      "destinationName": {
-        "ja": "国府津",
-        "en": "Kozu",
-        "zhCN": "Kozu"
-      },
-      "direction": "westbound",
-      "serviceDays": [
-        "all"
-      ],
-      "stops": [
-        {
-          "stationId": "mishima",
-          "arrival": null,
-          "departure": "19:02",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "numazu",
-          "arrival": "19:08",
-          "departure": "19:19",
-          "dayOffset": 0
-        }
-      ],
-      "operationSegments": [
-        {
-          "fromStationId": "mishima",
-          "toStationId": "numazu",
-          "diagramIds": [
-            "A71"
-          ],
-          "plannedFormations": [
-            {
-              "diagramId": "A71",
-              "family": "U"
-            }
-          ]
         }
       ],
       "trainType": {
