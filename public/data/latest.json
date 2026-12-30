@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2026-12-30",
-  "updatedAt": "2026-12-30T09:00:02+09:00",
+  "updatedAt": "2026-12-30T09:31:21+09:00",
   "source": {
     "id": "tokaido-shizuoka",
     "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -10,6 +10,38 @@
     "isMock": false
   },
   "assignments": [
+    {
+      "diagramId": "A143",
+      "rawFormation": "L6",
+      "currentUnits": [
+        "L6"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A152",
+      "rawFormation": "V5",
+      "currentUnits": [
+        "V5"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A26",
+      "rawFormation": "T14",
+      "currentUnits": [
+        "T14"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A27",
+      "rawFormation": "S6",
+      "currentUnits": [
+        "S6"
+      ],
+      "parseStatus": "parsed"
+    },
     {
       "diagramId": "A31",
       "rawFormation": "S5",
@@ -43,6 +75,22 @@
       "parseStatus": "parsed"
     },
     {
+      "diagramId": "A53",
+      "rawFormation": "N4",
+      "currentUnits": [
+        "N4"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A54",
+      "rawFormation": "S3",
+      "currentUnits": [
+        "S3"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
       "diagramId": "A59",
       "rawFormation": "N8",
       "currentUnits": [
@@ -55,6 +103,14 @@
       "rawFormation": "U1",
       "currentUnits": [
         "U1"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A65",
+      "rawFormation": "U4",
+      "currentUnits": [
+        "U4"
       ],
       "parseStatus": "parsed"
     },
@@ -91,11 +147,29 @@
       "parseStatus": "parsed"
     },
     {
+      "diagramId": "A82",
+      "rawFormation": "W6/K2",
+      "currentUnits": [
+        "W6",
+        "K2"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
       "diagramId": "A83",
       "rawFormation": "K9/L5",
       "currentUnits": [
         "K9",
         "L5"
+      ],
+      "parseStatus": "parsed"
+    },
+    {
+      "diagramId": "A90",
+      "rawFormation": "L8/K6",
+      "currentUnits": [
+        "L8",
+        "K6"
       ],
       "parseStatus": "parsed"
     }
