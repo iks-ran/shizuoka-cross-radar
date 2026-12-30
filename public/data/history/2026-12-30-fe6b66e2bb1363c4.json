@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-30",
-    "updatedAt": "2026-12-30T10:05:01+09:00",
+    "updatedAt": "2026-12-30T10:35:05+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -54573,7 +54573,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2026-12-30",
-    "updatedAt": "2026-12-30T10:00:02+09:00",
+    "updatedAt": "2026-12-30T10:16:29+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -54722,6 +54722,14 @@
         "rawFormation": "F11",
         "currentUnits": [
           "F11"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A710",
+        "rawFormation": "F12",
+        "currentUnits": [
+          "F12"
         ],
         "parseStatus": "parsed"
       },
