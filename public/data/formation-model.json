@@ -572,13 +572,13 @@
     },
     {
       "diagramId": "A52",
-      "observedDays": 29,
+      "observedDays": 30,
       "outcomes": [
         {
           "families": [
             "N"
           ],
-          "days": 21
+          "days": 22
         },
         {
           "families": [
@@ -5082,24 +5082,6 @@
                 "S"
               ],
               "probability": 0.003
-            }
-          ]
-        },
-        {
-          "diagramId": "A52",
-          "lastSeen": "2026-12-29",
-          "outcomes": [
-            {
-              "families": [
-                "N"
-              ],
-              "probability": 0.891
-            },
-            {
-              "families": [
-                "S"
-              ],
-              "probability": 0.109
             }
           ]
         },
