@@ -1557,13 +1557,13 @@
     },
     {
       "diagramId": "A149",
-      "observedDays": 24,
+      "observedDays": 25,
       "outcomes": [
         {
           "families": [
             "V"
           ],
-          "days": 20
+          "days": 21
         },
         {
           "families": [
@@ -1665,13 +1665,13 @@
     },
     {
       "diagramId": "A155",
-      "observedDays": 16,
+      "observedDays": 17,
       "outcomes": [
         {
           "families": [
             "V"
           ],
-          "days": 10
+          "days": 11
         },
         {
           "families": [
