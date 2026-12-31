@@ -3,6 +3,11 @@
   "timeZone": "Asia/Tokyo",
   "dates": [
     {
+      "serviceDate": "2027-01-01",
+      "path": "history/2027-01-01-e114b87d4418f600.json",
+      "firstObservedAt": "2027-01-01T08:05:26.490974+09:00"
+    },
+    {
       "serviceDate": "2026-12-31",
       "path": "history/2026-12-31-8dd2d0f2fd11ac12.json",
       "firstObservedAt": "2026-12-31T05:05:32.312009+09:00"
