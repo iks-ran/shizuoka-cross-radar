@@ -5176,18 +5176,6 @@
           ]
         },
         {
-          "diagramId": "A69",
-          "lastSeen": "2026-12-30",
-          "outcomes": [
-            {
-              "families": [
-                "U"
-              ],
-              "probability": 1.0
-            }
-          ]
-        },
-        {
           "diagramId": "A70",
           "lastSeen": "2026-12-30",
           "outcomes": [
