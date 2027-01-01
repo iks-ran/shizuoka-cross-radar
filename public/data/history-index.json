@@ -4,7 +4,7 @@
   "dates": [
     {
       "serviceDate": "2027-01-01",
-      "path": "history/2027-01-01-60c806f4c7847d43.json",
+      "path": "history/2027-01-01-114ec63104b69948.json",
       "firstObservedAt": "2027-01-01T08:05:26.490974+09:00"
     },
     {
@@ -146,11 +146,6 @@
       "serviceDate": "2026-12-04",
       "path": "history/2026-12-04-7d6f9bd5af57340b.json",
       "firstObservedAt": "2026-12-04T18:06:12.377160+09:00"
-    },
-    {
-      "serviceDate": "2026-12-03",
-      "path": "history/2026-12-03-b04be791c115b594.json",
-      "firstObservedAt": null
     }
   ]
 }
