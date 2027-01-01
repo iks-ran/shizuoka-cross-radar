@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2027-01-01",
-    "updatedAt": "2027-01-01T14:05:16+09:00",
+    "updatedAt": "2027-01-01T14:35:14+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -28392,7 +28392,7 @@
       {
         "id": "jrcentral-2027010110107581200010-758m",
         "trainNumber": "758M",
-        "destinationStationId": "numazu",
+        "destinationStationId": "shizuoka",
         "destinationName": {
           "ja": "沼津",
           "en": "Numazu",
@@ -28508,90 +28508,6 @@
           {
             "stationId": "shizuoka",
             "arrival": "15:02",
-            "departure": "15:03",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "higashishizuoka",
-            "arrival": "15:06",
-            "departure": "15:06",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "kusanagi",
-            "arrival": "15:09",
-            "departure": "15:10",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "shimizu",
-            "arrival": "15:14",
-            "departure": "15:14",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "okitsu",
-            "arrival": "15:19",
-            "departure": "15:19",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "yui",
-            "arrival": "15:24",
-            "departure": "15:24",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "kambara",
-            "arrival": "15:27",
-            "departure": "15:28",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "shinkambara",
-            "arrival": "15:30",
-            "departure": "15:30",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "fujikawa",
-            "arrival": "15:33",
-            "departure": "15:34",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "fuji",
-            "arrival": "15:37",
-            "departure": "15:38",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "yoshiwara",
-            "arrival": "15:41",
-            "departure": "15:42",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "higashitagonoura",
-            "arrival": "15:45",
-            "departure": "15:45",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "hara",
-            "arrival": "15:49",
-            "departure": "15:49",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "katahama",
-            "arrival": "15:52",
-            "departure": "15:52",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "numazu",
-            "arrival": "15:57",
             "departure": null,
             "dayOffset": 0
           }
@@ -28599,7 +28515,7 @@
         "operationSegments": [
           {
             "fromStationId": "hamamatsu",
-            "toStationId": "numazu",
+            "toStationId": "shizuoka",
             "diagramIds": [
               "A65"
             ],
@@ -30379,94 +30295,6 @@
         }
       },
       {
-        "id": "jrcentral-2027010110109751200010-975m",
-        "trainNumber": "975M",
-        "destinationStationId": "toyohashi",
-        "destinationName": {
-          "ja": "豊橋",
-          "en": "Toyohashi",
-          "zhCN": "Toyohashi"
-        },
-        "direction": "westbound",
-        "serviceDays": [
-          "all"
-        ],
-        "stops": [
-          {
-            "stationId": "hamamatsu",
-            "arrival": null,
-            "departure": "14:27",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "takatsuka",
-            "arrival": "14:31",
-            "departure": "14:32",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "maisaka",
-            "arrival": "14:36",
-            "departure": "14:36",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "bentenjima",
-            "arrival": "14:39",
-            "departure": "14:39",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "araimachi",
-            "arrival": "14:42",
-            "departure": "14:42",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "washizu",
-            "arrival": "14:45",
-            "departure": "14:46",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "shinjohara",
-            "arrival": "14:50",
-            "departure": "14:50",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "futagawa",
-            "arrival": "14:54",
-            "departure": "14:54",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "toyohashi",
-            "arrival": "15:00",
-            "departure": null,
-            "dayOffset": 0
-          }
-        ],
-        "operationSegments": [
-          {
-            "fromStationId": "hamamatsu",
-            "toStationId": "toyohashi",
-            "diagramIds": [
-              "A83"
-            ],
-            "plannedFormations": []
-          }
-        ],
-        "trainType": {
-          "code": "local",
-          "name": {
-            "ja": "普通",
-            "en": "Local",
-            "zhCN": "Local"
-          }
-        }
-      },
-      {
         "id": "jrcentral-2027010110102491203390-249m",
         "trainNumber": "249M",
         "destinationStationId": "numazu",
@@ -31605,6 +31433,58 @@
         }
       },
       {
+        "id": "jrcentral-2027010110109751200010-975m",
+        "trainNumber": "975M",
+        "destinationStationId": "toyohashi",
+        "destinationName": {
+          "ja": "豊橋",
+          "en": "Toyohashi",
+          "zhCN": "Toyohashi"
+        },
+        "direction": "westbound",
+        "serviceDays": [
+          "all"
+        ],
+        "stops": [
+          {
+            "stationId": "shinjohara",
+            "arrival": null,
+            "departure": "14:50",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "futagawa",
+            "arrival": "14:54",
+            "departure": "14:54",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "toyohashi",
+            "arrival": "15:00",
+            "departure": null,
+            "dayOffset": 0
+          }
+        ],
+        "operationSegments": [
+          {
+            "fromStationId": "shinjohara",
+            "toStationId": "toyohashi",
+            "diagramIds": [
+              "A83"
+            ],
+            "plannedFormations": []
+          }
+        ],
+        "trainType": {
+          "code": "local",
+          "name": {
+            "ja": "普通",
+            "en": "Local",
+            "zhCN": "Local"
+          }
+        }
+      },
+      {
         "id": "jrcentral-2027010110104631203360-463m",
         "trainNumber": "463M",
         "destinationStationId": "shimada",
@@ -32201,6 +32081,128 @@
         }
       },
       {
+        "id": "jrcentral-2027010119007581203540-758m",
+        "trainNumber": "特758M",
+        "destinationStationId": "numazu",
+        "destinationName": {
+          "ja": "沼津",
+          "en": "Numazu",
+          "zhCN": "Numazu"
+        },
+        "direction": "eastbound",
+        "serviceDays": [
+          "all"
+        ],
+        "stops": [
+          {
+            "stationId": "shizuoka",
+            "arrival": null,
+            "departure": "15:03",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "higashishizuoka",
+            "arrival": "15:06",
+            "departure": "15:06",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "kusanagi",
+            "arrival": "15:09",
+            "departure": "15:10",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "shimizu",
+            "arrival": "15:14",
+            "departure": "15:14",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "okitsu",
+            "arrival": "15:19",
+            "departure": "15:19",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "yui",
+            "arrival": "15:24",
+            "departure": "15:24",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "kambara",
+            "arrival": "15:27",
+            "departure": "15:28",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "shinkambara",
+            "arrival": "15:30",
+            "departure": "15:30",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "fujikawa",
+            "arrival": "15:33",
+            "departure": "15:34",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "fuji",
+            "arrival": "15:37",
+            "departure": "15:38",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "yoshiwara",
+            "arrival": "15:41",
+            "departure": "15:42",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "higashitagonoura",
+            "arrival": "15:45",
+            "departure": "15:45",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "hara",
+            "arrival": "15:49",
+            "departure": "15:49",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "katahama",
+            "arrival": "15:52",
+            "departure": "15:52",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "numazu",
+            "arrival": "15:57",
+            "departure": null,
+            "dayOffset": 0
+          }
+        ],
+        "operationSegments": [
+          {
+            "fromStationId": "shizuoka",
+            "toStationId": "numazu",
+            "diagramIds": [],
+            "plannedFormations": []
+          }
+        ],
+        "trainType": {
+          "code": "local",
+          "name": {
+            "ja": "普通",
+            "en": "Local",
+            "zhCN": "Local"
+          }
+        }
+      },
+      {
         "id": "jrcentral-2027010110109791200010-979m",
         "trainNumber": "979M",
         "destinationStationId": "toyohashi",
@@ -32342,7 +32344,7 @@
       {
         "id": "jrcentral-2027010110109821200100-982m",
         "trainNumber": "982M",
-        "destinationStationId": "hamamatsu",
+        "destinationStationId": "shinjohara",
         "destinationName": {
           "ja": "浜松",
           "en": "Hamamatsu",
@@ -32368,42 +32370,6 @@
           {
             "stationId": "shinjohara",
             "arrival": "15:17",
-            "departure": "15:17",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "washizu",
-            "arrival": "15:21",
-            "departure": "15:22",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "araimachi",
-            "arrival": "15:25",
-            "departure": "15:25",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "bentenjima",
-            "arrival": "15:28",
-            "departure": "15:28",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "maisaka",
-            "arrival": "15:31",
-            "departure": "15:31",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "takatsuka",
-            "arrival": "15:35",
-            "departure": "15:35",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "hamamatsu",
-            "arrival": "15:41",
             "departure": null,
             "dayOffset": 0
           }
@@ -32411,7 +32377,7 @@
         "operationSegments": [
           {
             "fromStationId": "toyohashi",
-            "toStationId": "hamamatsu",
+            "toStationId": "shinjohara",
             "diagramIds": [
               "A83"
             ],
@@ -32675,11 +32641,11 @@
       {
         "id": "jrcentral-2027010110114361203540-1436m",
         "trainNumber": "1436M",
-        "destinationStationId": "atami",
+        "destinationStationId": "numazu",
         "destinationName": {
-          "ja": "熱海",
-          "en": "Atami",
-          "zhCN": "Atami"
+          "ja": "沼津",
+          "en": "Numazu",
+          "zhCN": "Numazu"
         },
         "direction": "eastbound",
         "serviceDays": [
@@ -32773,24 +32739,6 @@
           {
             "stationId": "numazu",
             "arrival": "16:08",
-            "departure": "16:09",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "mishima",
-            "arrival": "16:14",
-            "departure": "16:14",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "kannami",
-            "arrival": "16:19",
-            "departure": "16:19",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "atami",
-            "arrival": "16:29",
             "departure": null,
             "dayOffset": 0
           }
@@ -32798,7 +32746,7 @@
         "operationSegments": [
           {
             "fromStationId": "shizuoka",
-            "toStationId": "atami",
+            "toStationId": "numazu",
             "diagramIds": [
               "A69"
             ],
@@ -36034,6 +35982,62 @@
             "diagramIds": [
               "A91"
             ],
+            "plannedFormations": []
+          }
+        ],
+        "trainType": {
+          "code": "local",
+          "name": {
+            "ja": "普通",
+            "en": "Local",
+            "zhCN": "Local"
+          }
+        }
+      },
+      {
+        "id": "jrcentral-2027010119014361203400-1436m",
+        "trainNumber": "特1436M",
+        "destinationStationId": "atami",
+        "destinationName": {
+          "ja": "熱海",
+          "en": "Atami",
+          "zhCN": "Atami"
+        },
+        "direction": "eastbound",
+        "serviceDays": [
+          "all"
+        ],
+        "stops": [
+          {
+            "stationId": "numazu",
+            "arrival": null,
+            "departure": "16:09",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "mishima",
+            "arrival": "16:14",
+            "departure": "16:14",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "kannami",
+            "arrival": "16:19",
+            "departure": "16:19",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "atami",
+            "arrival": "16:29",
+            "departure": null,
+            "dayOffset": 0
+          }
+        ],
+        "operationSegments": [
+          {
+            "fromStationId": "numazu",
+            "toStationId": "atami",
+            "diagramIds": [],
             "plannedFormations": []
           }
         ],
@@ -54573,7 +54577,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2027-01-01",
-    "updatedAt": "2027-01-01T14:00:02+09:00",
+    "updatedAt": "2027-01-01T14:32:38+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -54618,6 +54622,14 @@
         "rawFormation": "V1",
         "currentUnits": [
           "V1"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A147",
+        "rawFormation": "V3",
+        "currentUnits": [
+          "V3"
         ],
         "parseStatus": "parsed"
       },
@@ -54870,6 +54882,14 @@
         "parseStatus": "parsed"
       },
       {
+        "diagramId": "A54",
+        "rawFormation": "N5",
+        "currentUnits": [
+          "N5"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
         "diagramId": "A55",
         "rawFormation": "N4",
         "currentUnits": [
@@ -55061,6 +55081,15 @@
         "currentUnits": [
           "W6",
           "K2"
+        ],
+        "parseStatus": "parsed"
+      },
+      {
+        "diagramId": "A85",
+        "rawFormation": "K9/L5",
+        "currentUnits": [
+          "K9",
+          "L5"
         ],
         "parseStatus": "parsed"
       },
