@@ -1719,13 +1719,13 @@
     },
     {
       "diagramId": "A704",
-      "observedDays": 20,
+      "observedDays": 21,
       "outcomes": [
         {
           "families": [
             "F"
           ],
-          "days": 20
+          "days": 21
         }
       ]
     },
@@ -5699,18 +5699,6 @@
         {
           "diagramId": "A703",
           "lastSeen": "2027-01-01",
-          "outcomes": [
-            {
-              "families": [
-                "F"
-              ],
-              "probability": 1.0
-            }
-          ]
-        },
-        {
-          "diagramId": "A704",
-          "lastSeen": "2026-12-30",
           "outcomes": [
             {
               "families": [
