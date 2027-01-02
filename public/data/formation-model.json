@@ -920,8 +920,15 @@
     },
     {
       "diagramId": "A81",
-      "observedDays": 1,
+      "observedDays": 2,
       "outcomes": [
+        {
+          "families": [
+            "K",
+            "K"
+          ],
+          "days": 1
+        },
         {
           "families": [
             "L",
