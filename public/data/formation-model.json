@@ -1187,14 +1187,7 @@
             "K",
             "L"
           ],
-          "days": 5
-        },
-        {
-          "families": [
-            "W",
-            "W"
-          ],
-          "days": 5
+          "days": 6
         },
         {
           "families": [
@@ -1206,6 +1199,13 @@
         {
           "families": [
             "L",
+            "W"
+          ],
+          "days": 4
+        },
+        {
+          "families": [
+            "W",
             "W"
           ],
           "days": 4
@@ -1449,13 +1449,13 @@
     },
     {
       "diagramId": "A143",
-      "observedDays": 15,
+      "observedDays": 16,
       "outcomes": [
         {
           "families": [
             "V"
           ],
-          "days": 12
+          "days": 13
         },
         {
           "families": [
@@ -1629,13 +1629,13 @@
     },
     {
       "diagramId": "A153",
-      "observedDays": 18,
+      "observedDays": 19,
       "outcomes": [
         {
           "families": [
             "V"
           ],
-          "days": 16
+          "days": 17
         },
         {
           "families": [
@@ -1707,13 +1707,13 @@
     },
     {
       "diagramId": "A703",
-      "observedDays": 21,
+      "observedDays": 22,
       "outcomes": [
         {
           "families": [
             "F"
           ],
-          "days": 21
+          "days": 22
         }
       ]
     },
@@ -1767,13 +1767,13 @@
     },
     {
       "diagramId": "A708",
-      "observedDays": 24,
+      "observedDays": 25,
       "outcomes": [
         {
           "families": [
             "F"
           ],
-          "days": 24
+          "days": 25
         }
       ]
     },
@@ -4701,43 +4701,7 @@
       "serviceDate": "2027-01-02",
       "diagrams": [
         {
-          "diagramId": "A701",
-          "lastSeen": "2027-01-01",
-          "outcomes": [
-            {
-              "families": [
-                "F"
-              ],
-              "probability": 1.0
-            }
-          ]
-        },
-        {
           "diagramId": "A702",
-          "lastSeen": "2027-01-01",
-          "outcomes": [
-            {
-              "families": [
-                "F"
-              ],
-              "probability": 1.0
-            }
-          ]
-        },
-        {
-          "diagramId": "A703",
-          "lastSeen": "2027-01-01",
-          "outcomes": [
-            {
-              "families": [
-                "F"
-              ],
-              "probability": 1.0
-            }
-          ]
-        },
-        {
-          "diagramId": "A708",
           "lastSeen": "2027-01-01",
           "outcomes": [
             {
