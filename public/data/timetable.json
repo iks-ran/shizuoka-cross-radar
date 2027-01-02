@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2027-01-02",
-  "updatedAt": "2027-01-02T17:04:59+09:00",
+  "updatedAt": "2027-01-02T17:35:04+09:00",
   "source": {
     "id": "jr-central",
     "label": "JR Central conventional-line train information",
@@ -29787,9 +29787,9 @@
       "trainNumber": "461M",
       "destinationStationId": "shizuoka",
       "destinationName": {
-        "ja": "静岡",
-        "en": "Shizuoka",
-        "zhCN": "Shizuoka"
+        "ja": "浜松",
+        "en": "Hamamatsu",
+        "zhCN": "Hamamatsu"
       },
       "direction": "westbound",
       "serviceDays": [

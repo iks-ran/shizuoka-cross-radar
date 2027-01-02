@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2027-01-02",
-    "updatedAt": "2027-01-02T17:04:59+09:00",
+    "updatedAt": "2027-01-02T17:35:04+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -29790,9 +29790,9 @@
         "trainNumber": "461M",
         "destinationStationId": "shizuoka",
         "destinationName": {
-          "ja": "静岡",
-          "en": "Shizuoka",
-          "zhCN": "Shizuoka"
+          "ja": "浜松",
+          "en": "Hamamatsu",
+          "zhCN": "Hamamatsu"
         },
         "direction": "westbound",
         "serviceDays": [
@@ -53129,7 +53129,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2027-01-02",
-    "updatedAt": "2027-01-02T17:00:02+09:00",
+    "updatedAt": "2027-01-02T17:34:11+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -53187,9 +53187,9 @@
       },
       {
         "diagramId": "A150",
-        "rawFormation": "V13",
+        "rawFormation": "V13→L6",
         "currentUnits": [
-          "V13"
+          "L6"
         ],
         "parseStatus": "parsed"
       },
@@ -53662,9 +53662,9 @@
       },
       {
         "diagramId": "A85",
-        "rawFormation": "W6/K2→W9/K2",
+        "rawFormation": "W6/K2",
         "currentUnits": [
-          "W9",
+          "W6",
           "K2"
         ],
         "parseStatus": "parsed"

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2027-01-02",
-  "updatedAt": "2027-01-02T17:00:02+09:00",
+  "updatedAt": "2027-01-02T17:34:11+09:00",
   "source": {
     "id": "tokaido-shizuoka",
     "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -60,9 +60,9 @@
     },
     {
       "diagramId": "A150",
-      "rawFormation": "V13",
+      "rawFormation": "V13→L6",
       "currentUnits": [
-        "V13"
+        "L6"
       ],
       "parseStatus": "parsed"
     },
@@ -535,9 +535,9 @@
     },
     {
       "diagramId": "A85",
-      "rawFormation": "W6/K2→W9/K2",
+      "rawFormation": "W6/K2",
       "currentUnits": [
-        "W9",
+        "W6",
         "K2"
       ],
       "parseStatus": "parsed"
