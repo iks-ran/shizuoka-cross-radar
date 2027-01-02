@@ -800,13 +800,13 @@
     },
     {
       "diagramId": "A66",
-      "observedDays": 16,
+      "observedDays": 17,
       "outcomes": [
         {
           "families": [
             "U"
           ],
-          "days": 16
+          "days": 17
         }
       ]
     },
@@ -1683,6 +1683,18 @@
     },
     {
       "diagramId": "A701",
+      "observedDays": 23,
+      "outcomes": [
+        {
+          "families": [
+            "F"
+          ],
+          "days": 23
+        }
+      ]
+    },
+    {
+      "diagramId": "A702",
       "observedDays": 22,
       "outcomes": [
         {
@@ -1690,18 +1702,6 @@
             "F"
           ],
           "days": 22
-        }
-      ]
-    },
-    {
-      "diagramId": "A702",
-      "observedDays": 21,
-      "outcomes": [
-        {
-          "families": [
-            "F"
-          ],
-          "days": 21
         }
       ]
     },
@@ -4699,20 +4699,7 @@
     },
     {
       "serviceDate": "2027-01-02",
-      "diagrams": [
-        {
-          "diagramId": "A702",
-          "lastSeen": "2027-01-01",
-          "outcomes": [
-            {
-              "families": [
-                "F"
-              ],
-              "probability": 1.0
-            }
-          ]
-        }
-      ]
+      "diagrams": []
     }
   ]
 }
