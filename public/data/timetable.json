@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Tokyo",
   "serviceDate": "2027-01-02",
-  "updatedAt": "2027-01-02T17:35:04+09:00",
+  "updatedAt": "2027-01-02T18:04:59+09:00",
   "source": {
     "id": "jr-central",
     "label": "JR Central conventional-line train information",
@@ -35234,11 +35234,11 @@
     {
       "id": "jrcentral-2027010210104801203610-480m",
       "trainNumber": "480M",
-      "destinationStationId": "atami",
+      "destinationStationId": "mishima",
       "destinationName": {
-        "ja": "熱海",
-        "en": "Atami",
-        "zhCN": "Atami"
+        "ja": "三島",
+        "en": "Mishima",
+        "zhCN": "Mishima"
       },
       "direction": "eastbound",
       "serviceDays": [
@@ -35380,18 +35380,6 @@
         {
           "stationId": "mishima",
           "arrival": "18:01",
-          "departure": "18:01",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kannami",
-          "arrival": "18:07",
-          "departure": "18:07",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "atami",
-          "arrival": "18:16",
           "departure": null,
           "dayOffset": 0
         }
@@ -35407,7 +35395,7 @@
         },
         {
           "fromStationId": "shizuoka",
-          "toStationId": "atami",
+          "toStationId": "mishima",
           "diagramIds": [
             "A31",
             "A34"
@@ -38088,9 +38076,9 @@
       "trainNumber": "490M",
       "destinationStationId": "shizuoka",
       "destinationName": {
-        "ja": "熱海",
-        "en": "Atami",
-        "zhCN": "Atami"
+        "ja": "静岡",
+        "en": "Shizuoka",
+        "zhCN": "Shizuoka"
       },
       "direction": "eastbound",
       "serviceDays": [
@@ -40752,65 +40740,6 @@
       }
     },
     {
-      "id": "jrcentral-2027010210114311203360-1431m",
-      "trainNumber": "1431M",
-      "destinationStationId": "numazu",
-      "destinationName": {
-        "ja": "沼津",
-        "en": "Numazu",
-        "zhCN": "Numazu"
-      },
-      "direction": "westbound",
-      "serviceDays": [
-        "all"
-      ],
-      "stops": [
-        {
-          "stationId": "atami",
-          "arrival": null,
-          "departure": "18:20",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "kannami",
-          "arrival": "18:28",
-          "departure": "18:28",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "mishima",
-          "arrival": "18:33",
-          "departure": "18:33",
-          "dayOffset": 0
-        },
-        {
-          "stationId": "numazu",
-          "arrival": "18:38",
-          "departure": null,
-          "dayOffset": 0
-        }
-      ],
-      "operationSegments": [
-        {
-          "fromStationId": "atami",
-          "toStationId": "numazu",
-          "diagramIds": [
-            "A31",
-            "A34"
-          ],
-          "plannedFormations": []
-        }
-      ],
-      "trainType": {
-        "code": "local",
-        "name": {
-          "ja": "普通",
-          "en": "Local",
-          "zhCN": "Local"
-        }
-      }
-    },
-    {
       "id": "jrcentral-2027010210107781200010-778m",
       "trainNumber": "778M",
       "destinationStationId": "okitsu",
@@ -41413,6 +41342,53 @@
               "family": "U"
             }
           ]
+        }
+      ],
+      "trainType": {
+        "code": "local",
+        "name": {
+          "ja": "普通",
+          "en": "Local",
+          "zhCN": "Local"
+        }
+      }
+    },
+    {
+      "id": "jrcentral-2027010210114311203360-1431m",
+      "trainNumber": "1431M",
+      "destinationStationId": "numazu",
+      "destinationName": {
+        "ja": "沼津",
+        "en": "Numazu",
+        "zhCN": "Numazu"
+      },
+      "direction": "westbound",
+      "serviceDays": [
+        "all"
+      ],
+      "stops": [
+        {
+          "stationId": "mishima",
+          "arrival": null,
+          "departure": "18:33",
+          "dayOffset": 0
+        },
+        {
+          "stationId": "numazu",
+          "arrival": "18:38",
+          "departure": null,
+          "dayOffset": 0
+        }
+      ],
+      "operationSegments": [
+        {
+          "fromStationId": "mishima",
+          "toStationId": "numazu",
+          "diagramIds": [
+            "A31",
+            "A34"
+          ],
+          "plannedFormations": []
         }
       ],
       "trainType": {
