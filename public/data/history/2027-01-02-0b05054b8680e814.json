@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2027-01-02",
-    "updatedAt": "2027-01-02T15:35:26+09:00",
+    "updatedAt": "2027-01-02T16:04:55+09:00",
     "source": {
       "id": "jr-central",
       "label": "JR Central conventional-line train information",
@@ -31241,9 +31241,9 @@
         "trainNumber": "特463M",
         "destinationStationId": "shizuoka",
         "destinationName": {
-          "ja": "島田",
-          "en": "Shimada",
-          "zhCN": "Shimada"
+          "ja": "静岡",
+          "en": "Shizuoka",
+          "zhCN": "Shizuoka"
         },
         "direction": "westbound",
         "serviceDays": [
@@ -38304,7 +38304,7 @@
       {
         "id": "jrcentral-2027010210104901200010-490m",
         "trainNumber": "490M",
-        "destinationStationId": "atami",
+        "destinationStationId": "shizuoka",
         "destinationName": {
           "ja": "熱海",
           "en": "Atami",
@@ -38420,108 +38420,6 @@
           {
             "stationId": "shizuoka",
             "arrival": "18:35",
-            "departure": "18:37",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "higashishizuoka",
-            "arrival": "18:39",
-            "departure": "18:40",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "kusanagi",
-            "arrival": "18:43",
-            "departure": "18:44",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "shimizu",
-            "arrival": "18:48",
-            "departure": "18:48",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "okitsu",
-            "arrival": "18:53",
-            "departure": "18:53",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "yui",
-            "arrival": "18:58",
-            "departure": "18:59",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "kambara",
-            "arrival": "19:02",
-            "departure": "19:02",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "shinkambara",
-            "arrival": "19:05",
-            "departure": "19:05",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "fujikawa",
-            "arrival": "19:09",
-            "departure": "19:09",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "fuji",
-            "arrival": "19:13",
-            "departure": "19:13",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "yoshiwara",
-            "arrival": "19:17",
-            "departure": "19:17",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "higashitagonoura",
-            "arrival": "19:21",
-            "departure": "19:21",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "hara",
-            "arrival": "19:25",
-            "departure": "19:25",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "katahama",
-            "arrival": "19:28",
-            "departure": "19:28",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "numazu",
-            "arrival": "19:32",
-            "departure": "19:33",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "mishima",
-            "arrival": "19:38",
-            "departure": "19:39",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "kannami",
-            "arrival": "19:44",
-            "departure": "19:44",
-            "dayOffset": 0
-          },
-          {
-            "stationId": "atami",
-            "arrival": "19:53",
             "departure": null,
             "dayOffset": 0
           }
@@ -38529,7 +38427,7 @@
         "operationSegments": [
           {
             "fromStationId": "hamamatsu",
-            "toStationId": "atami",
+            "toStationId": "shizuoka",
             "diagramIds": [
               "A85"
             ],
@@ -42083,6 +41981,146 @@
             "diagramIds": [
               "A88"
             ],
+            "plannedFormations": []
+          }
+        ],
+        "trainType": {
+          "code": "local",
+          "name": {
+            "ja": "普通",
+            "en": "Local",
+            "zhCN": "Local"
+          }
+        }
+      },
+      {
+        "id": "jrcentral-2027010219004901203540-490m",
+        "trainNumber": "特490M",
+        "destinationStationId": "atami",
+        "destinationName": {
+          "ja": "熱海",
+          "en": "Atami",
+          "zhCN": "Atami"
+        },
+        "direction": "eastbound",
+        "serviceDays": [
+          "all"
+        ],
+        "stops": [
+          {
+            "stationId": "shizuoka",
+            "arrival": null,
+            "departure": "18:37",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "higashishizuoka",
+            "arrival": "18:39",
+            "departure": "18:40",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "kusanagi",
+            "arrival": "18:43",
+            "departure": "18:44",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "shimizu",
+            "arrival": "18:48",
+            "departure": "18:48",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "okitsu",
+            "arrival": "18:53",
+            "departure": "18:53",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "yui",
+            "arrival": "18:58",
+            "departure": "18:59",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "kambara",
+            "arrival": "19:02",
+            "departure": "19:02",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "shinkambara",
+            "arrival": "19:05",
+            "departure": "19:05",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "fujikawa",
+            "arrival": "19:09",
+            "departure": "19:09",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "fuji",
+            "arrival": "19:13",
+            "departure": "19:13",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "yoshiwara",
+            "arrival": "19:17",
+            "departure": "19:17",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "higashitagonoura",
+            "arrival": "19:21",
+            "departure": "19:21",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "hara",
+            "arrival": "19:25",
+            "departure": "19:25",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "katahama",
+            "arrival": "19:28",
+            "departure": "19:28",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "numazu",
+            "arrival": "19:32",
+            "departure": "19:33",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "mishima",
+            "arrival": "19:38",
+            "departure": "19:39",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "kannami",
+            "arrival": "19:44",
+            "departure": "19:44",
+            "dayOffset": 0
+          },
+          {
+            "stationId": "atami",
+            "arrival": "19:53",
+            "departure": null,
+            "dayOffset": 0
+          }
+        ],
+        "operationSegments": [
+          {
+            "fromStationId": "shizuoka",
+            "toStationId": "atami",
+            "diagramIds": [],
             "plannedFormations": []
           }
         ],
@@ -53217,7 +53255,7 @@
     "schemaVersion": 1,
     "timeZone": "Asia/Tokyo",
     "serviceDate": "2027-01-02",
-    "updatedAt": "2027-01-02T15:00:01+09:00",
+    "updatedAt": "2027-01-02T16:00:06+09:00",
     "source": {
       "id": "tokaido-shizuoka",
       "label": "Tokaido Line Shizuoka Area Operation Information",
@@ -53379,9 +53417,9 @@
       },
       {
         "diagramId": "A29",
-        "rawFormation": "T14",
+        "rawFormation": "T14→T10",
         "currentUnits": [
-          "T14"
+          "T10"
         ],
         "parseStatus": "parsed"
       },
